@@ -1,10 +1,7 @@
 # Same Knowledge, Different Graph: Knowledge-Graph Foundation Models Are Not Schema-Invariant
 
-Code, result files and analysis scripts for the paper of the same title (under double-blind review).
-The paper asks one question: when the same facts are written in a different but equivalent graph
-encoding, do knowledge-graph foundation models (KGFMs) still give the same answers?
-
-The repository contains
+When the same facts are written in a different but equivalent graph encoding, do knowledge-graph
+foundation models (KGFMs) still give the same answers? This repository contains
 
 * **SchemaShift**, a library of answer-preserving schema rewrites with a symbolic validator,
 * an evaluation protocol that changes only the encoding of the background evidence and keeps
@@ -219,8 +216,7 @@ python scripts/make_tables_audit.py              # -> results/tables/table_{exac
 python scripts/make_figures_sensitivity.py       # -> results/figures/fig_sensitivity.{pdf,png}
 ```
 
-No number in a generated table is typed by hand; each `.tex` file names its source in a leading
-comment.
+Each generated `.tex` file names its source result files in a leading comment.
 
 ## Result files
 
