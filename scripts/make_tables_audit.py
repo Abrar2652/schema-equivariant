@@ -32,7 +32,7 @@ def exact_recovery():
         cell[(r["graph"], r["view"], r["variant"], r["support"])].append(r)
     settings = [("A", "2"), ("A", "1"), ("C", "2"), ("C", "1")]
     out = [r"\begin{tabular}{@{}ll" + "rr" * len(settings) + r"@{}}", r"\toprule",
-           r" & & \multicolumn{4}{c}{default rule} & \multicolumn{4}{c}{position-indexed purity}\\",
+           r" & & \multicolumn{4}{c}{baseline normalizer} & \multicolumn{4}{c}{position-indexed purity}\\",
            r"\cmidrule(lr){3-6}\cmidrule(l){7-10}",
            r" & & \multicolumn{2}{c}{$s=2$} & \multicolumn{2}{c}{$s=1$} & \multicolumn{2}{c}{$s=2$} & \multicolumn{2}{c}{$s=1$}\\",
            r"graph & view class & exact & gen./res. & exact & gen./res. & exact & gen./res. & exact & gen./res.\\", r"\midrule"]
@@ -108,11 +108,11 @@ def wikidata():
     S = json.loads((RES / "wikidata_statements" / "WD50K_summary_ranges.json").read_text())
     rows = [("direct edges (reference)", "direct"), ("background statements deleted", "deleted"),
             ("statement nodes with qualifiers", "native"),
-            (r"\quad normalized, default rule", "native+norm[A:s2:tau0.9:single]"),
+            (r"\quad normalized, baseline rule", "native+norm[A:s2:tau0.9:single]"),
             (r"\quad normalized, position-indexed (new)", "native+norm[C:s2:tau0.9:single]"),
             ("statement nodes, qualifiers removed", "native_noq"),
-            (r"\quad normalized, default rule", "native_noq+norm[A:s2:tau0.9:single]"),
-            (r"\quad normalized, default rule, $s=1$", "native_noq+norm[A:s1:tau0.9:single]"),
+            (r"\quad normalized, baseline rule", "native_noq+norm[A:s2:tau0.9:single]"),
+            (r"\quad normalized, baseline rule, $s=1$", "native_noq+norm[A:s1:tau0.9:single]"),
             ("direct edges, normalized (safety)", "direct+norm[A:s2:tau0.9:single]")]
     out = [r"\begin{tabular}{@{}lrrrrr@{}}", r"\toprule",
            r"view & MRR & $\Delta$MRR (95\% CI) & $\evc$ (95\% CI) & statements collapsed & entities collapsed\\", r"\midrule"]

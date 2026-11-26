@@ -1,12 +1,12 @@
-# Schema invariance of knowledge graph foundation models
+# Same Knowledge, Different Graph: Knowledge-Graph Foundation Models Are Not Schema-Invariant
 
-Code, result files and analysis scripts for a study of one question: when the same facts are
-written in a different but equivalent graph encoding, do knowledge graph foundation models (KGFMs)
-still give the same answers?
+Code, result files and analysis scripts for the paper of the same title (under double-blind review).
+The paper asks one question: when the same facts are written in a different but equivalent graph
+encoding, do knowledge-graph foundation models (KGFMs) still give the same answers?
 
 The repository contains
 
-* a library of **answer-preserving schema rewrites** with a symbolic validator,
+* **SchemaShift**, a library of answer-preserving schema rewrites with a symbolic validator,
 * an evaluation protocol that changes only the encoding of the background evidence and keeps
   queries, candidates and filters fixed,
 * a **structural normalizer** that tries to undo mediator-style encodings without knowing how the
@@ -34,10 +34,10 @@ mediator ("CVT") layout that Freebase used before FB15k-237 collapsed it.
 
 | View | Module | What changes |
 |---|---|---|
-| renamed | `permutation.py` | relation identifiers permuted; a hard control |
-| inverted | `inverse.py` | selected relations stored in the opposite direction |
+| renamed (T0) | `permutation.py` | relation identifiers permuted; a hard control |
+| inverted (T1) | `inverse.py` | every fact stored in the opposite direction, applied globally, with the query direction translated |
 | reified (T2) | `reification.py` | each fact becomes a mediator node with two role edges; also a shared-role variant and depth 2 and 3 |
-| path expansion | `path_expansion.py` | each fact becomes a two-edge path through a new node |
+| path expansion (T3) | `path_expansion.py` | each fact becomes a two-edge path through a new node |
 | mixed | `mixed.py` | different facts of one graph use different encodings |
 | Freebase mediator | `freebase_cvt.py` | 144 of the 237 FB15k-237 relations expanded back to their Freebase mediator form |
 | deleted, noise | `ablation.py` | the reference views: facts removed, or replaced by structure-matched random facts |
@@ -47,7 +47,7 @@ queries. `schema_shift/compose.py` composes rewrites.
 
 ### Normalizer (`baselines/`)
 
-`baselines/canonicalization.py` is the reference normalizer. A candidate mediator pattern (a "key")
+`baselines/canonicalization.py` is the baseline normalizer (Algorithm 1 of the paper). A candidate mediator pattern (a "key")
 is collapsed when it occurs at least `s` times (support) and the relations involved are used for
 that pattern in at least a fraction `tau` of their edges (purity). Defaults are `s = 2`,
 `tau = 0.9`. It reads only the graph: it never sees which nodes a rewrite introduced.
@@ -56,9 +56,9 @@ that pattern in at least a fraction `tau` of their edges (purity). Defaults are 
 
 | Variant | Purity numerator |
 |---|---|
-| A | edges whose mediator-side endpoint is a candidate of a support-qualified key; identical to the reference, decision for decision |
+| A | edges whose mediator-side endpoint is a candidate of a support-qualified key; identical to the baseline normalizer, decision for decision; the two positions of a path key are pooled |
 | B | edges whose mediator-side endpoint is any candidate |
-| C | as A, with the two positions of a path-shaped key counted separately |
+| C | position-indexed purity: as A, with the two positions of a path key counted separately |
 
 ## Repository layout
 
@@ -76,7 +76,8 @@ third_party/      patches for the backbone repositories (fetched by a script)
 
 ## Setup
 
-Tested with Python 3.12, PyTorch 2.4.0 (CUDA 12.1) and PyTorch Geometric 2.6.1 on 48 GB GPUs.
+All reported runs used one node with four 48 GB GPUs, Python 3.12, PyTorch 2.4.0 (CUDA 12.1), PyTorch
+Geometric 2.6.1, torch-scatter 2.1.2 and torch-sparse 0.6.18, in fp32.
 
 ```bash
 pip install -r requirements.txt          # install torch-scatter from the wheel index matching your torch build
@@ -97,17 +98,22 @@ kernel bit-for-bit on CoDExSmall.
 All benchmark graphs are downloaded automatically by ULTRA's dataset loaders into
 `third_party/ultra/kg-datasets/` the first time an experiment asks for them.
 
-| Graph | Role in the study |
-|---|---|
-| CoDExSmall, WN18RR | main diagnosis, all backbones, full sensitivity grid |
-| DBpedia100k, AristoV4, Hetionet | larger graphs for diagnosis, backbones and recovery audit |
-| ConceptNet100k | the graph where re-encoding raises accuracy; analyzed separately |
-| FB15k-237 | real dual encoding: collapsed relations against the Freebase mediator layout |
-| YAGO3-10 | untouched-graph safety check of the normalizer |
-| WD50K statements | Wikidata statement nodes with qualifiers, an encoding not produced by our rewrites |
+| Graph | Entities | Relations | Training edges | Test triples per fold | In pretraining mixture |
+|---|---|---|---|---|---|
+| CoDExSmall | 2,034 | 42 | 32,888 | full split | no |
+| WN18RR | 40,943 | 11 | 86,835 | 600 | yes, all backbones |
+| ConceptNet100k | 78,334 | 34 | 100,000 | full split | no |
+| AristoV4 | 44,949 | 1,605 | 242,567 | 600 | no |
+| FB15k-237 | 14,541 | 237 | 272,115 | 600 | yes, all backbones |
+| DBpedia100k | 99,604 | 470 | 597,572 | 1,000 | no |
+| YAGO3-10 | 123,182 | 37 | 1,079,040 | untouched-graph safety check only | no |
+| Hetionet | 45,158 | 24 | 2,025,177 | 500 | no |
 
-FB15k-237 is part of the pretraining mixture of ULTRA and FLOCK in its collapsed form, so results on
-it are not zero-shot.
+The caps are those of the main ULTRA diagnosis; other experiments state their cap in the result file
+name. Results on WN18RR and FB15k-237 are transductive, not zero-shot. FB15k-237 also provides the
+Freebase-style expansion (144 of its 237 relation names are collapsed mediator paths) and, through the
+BetaE logical-query splits, the complex-query experiment with UltraQuery. WD50K statements supply an
+externally defined encoding: Wikidata's statement nodes with qualifiers.
 
 WD50K is not downloaded automatically. Take `train.txt`, `valid.txt` and `test.txt` from
 `data/clean/wd50k/statements` of the StarE release (github.com/migalkin/StarE, commit `b294b9e2`,
@@ -118,7 +124,8 @@ CC BY 4.0) and place them in `data/wd50k_native/`.
 * **Task.** Filtered entity ranking for single-hop queries, head and tail prediction, with the
   released checkpoint of each backbone and no fine-tuning (ULTRA `ultra_3g`, MOTIF `motif_3g`, TRIX
   entity-prediction checkpoint, FLOCK entity checkpoint).
-* **Context-only protocol.** The relations of a graph are split into 5 folds. In fold *k* every
+* **Context-only protocol.** The relations of a graph are split into 5 folds, balanced by test
+  frequency by a deterministic rule that does not depend on the seed. In fold *k* every
   relation outside the fold is rewritten and the test triples whose relation is inside the fold are
   evaluated. The query relation therefore stays a plain edge type, the query stays one hop, and the
   union over folds is the whole test set.
@@ -131,7 +138,8 @@ CC BY 4.0) and place them in `data/wd50k_native/`.
   the cap and seed are in every result file name.
 * **Metrics.**
   * MRR and Hits@10 under filtered ranking.
-  * EVC: fraction of queries whose top-1 answer is the same as on the original view.
+  * EVC: fraction of queries whose top-1 answer is the same as on the original view. Scoring the
+    same graph twice with a deterministic model gives 0.999, which is the reference level.
   * NCD: `(EVC_null − EVC_view) / EVC_null`, where `EVC_null` is the agreement of the model with
     itself on the original view. It is 1 for deterministic models and below 1 for FLOCK, which
     samples random walks.
@@ -140,8 +148,11 @@ CC BY 4.0) and place them in `data/wd50k_native/`.
   * Exact recovery: equality of the directed labeled edge sets of the normalized graph and the source
     graph, up to a relation bijection. Only the validator reads the rewrite's record of introduced
     nodes; the normalizer does not.
-* **Uncertainty.** Intervals are 95% bootstrap intervals clustered by test triple (head and tail
-  query of a triple are resampled together). For FLOCK, 10 independent sampling replicates per view
+* **Seeds.** Seeds 0 and 1 fix the test subsample, the identifiers of introduced nodes, the
+  mixed-schema assignment and the noise wiring. On full-split graphs a second seed reproduces the run.
+* **Uncertainty.** Intervals in the main experiments are 95% paired bootstrap intervals over queries
+  (10,000 resamples). The audit and robustness analyses resample test triples, keeping the head and
+  tail query of a triple together. For FLOCK, 10 independent sampling replicates per view
   separate the effect of a rewrite from resampling noise.
 * **Normalizer settings.** Default `s = 2`, `tau = 0.9`, single pass. The sensitivity grid is
   `s ∈ {1, 2, 3, 5}` × `tau ∈ {0, 0.5, 0.7, 0.9, 1}` × three stopping rules (single pass, cap of six
@@ -225,29 +236,63 @@ comment.
 | `results/tables/`, `results/figures/` | generated LaTeX tables and figures |
 | `results/invalid/` | runs withdrawn because of a numerical fault, kept with an explanation; not used anywhere |
 
-## Main findings in the stored results
+## Paper items and where they come from
 
-* Renaming relations leaves every deterministic backbone exactly unchanged. Reifying the background
-  evidence does not: on WN18RR the schema cost ratio is 0.82 [0.78, 0.86], on CoDExSmall 0.98
-  [0.91, 1.05], and on DBpedia100k 1.31 [1.25, 1.37], so re-encoding costs about as much as deleting
-  the evidence, or more.
-* FLOCK also changes its answers: on CoDExSmall the top-1 distribution under reification moves beyond
-  resampling noise (excess total variation +0.106 [+0.087, +0.125]; renamed +0.008 [−0.003, +0.019]).
-  FLOCK was not run at its published walk budgets on the larger graphs.
-* After normalization at the default setting, ULTRA, MOTIF and TRIX return to their original top-1
-  answers on WN18RR and DBpedia100k (EVC 0.99–1.00); on CoDExSmall and AristoV4 agreement at `s = 2`
-  is lower for some backbones (0.91–0.97) and reaches 1.00 at `s = 1`.
-* The normalizer rarely restores the source graph exactly: 44 of 148 rewritten graph instances at
-  `s = 2`. On reification views it never collapses an original entity; on path-shaped views variant A
-  treats some original entities as mediators, which variant C avoids. Composed path expansion is
-  recovered by no variant.
-* Downstream results are flat for `tau` between 0.5 and 0.9 on three graphs. `tau = 0` fails on
-  WN18RR and DBpedia100k and `tau = 1` fails on shared-role and mixed views.
-* On Wikidata statements the normalizer recovers only part of the loss (MRR 0.290 direct, 0.190 with
-  statement nodes, 0.255 normalized); statements with qualifiers match no motif.
-* On ConceptNet100k re-encoding raises MRR, but structure-matched noise raises it almost as much, and
-  the gain is confined to high-degree answers. The original-view value we obtain (0.061) is lower
-  than the published one for reasons we could not determine.
+| Paper item | Experiment | Result files |
+|---|---|---|
+| Table 1, Fig. 4: reification on six graphs | `exp05` | `results/metrics/*_kfold5_ultra_3g_*` |
+| Tables 2, 6: MOTIF and TRIX | `exp05 --backbone` | `*_kfold5_{motif,trix}_*` |
+| Table 7: Freebase-style expansion | `exp10` | `FB15k237_freebase_cvt_*` |
+| Table 8, Fig. 7b: complex queries | `exp20` | `FB15k237LogicalQuery_schema_*` |
+| Tables 9, 10: inversion and query conditioning | `exp02`, `exp18` | `*_inversion_mechanism_*`, `*_prop2_finetune_*` |
+| Table 11, Fig. 8: FLOCK against ULTRA | `exp06` | `*_flock_kfold5_*` |
+| Table 12: SchemaPetals | `exp15` | `schemapetals_*` |
+| Table 13: learned objectives | `exp11` | `*_schematrain_*` |
+| Table 14: view-specific fine-tuning | `exp08` | `*_viewtrain_*` |
+| Tables 15, 16, Figs. 7a, 9: composition | `exp13` | `*_composition_*` |
+| Tables 17–19: normalizer, blind against oracle, three backbones | `exp07` | `*_canon_kfold5_*` |
+| Tables 20, 21: untouched graphs | `exp12`, `exp09` | `blind_canonicalization*`, `canon_safety*` |
+| Table 22: additive against collapsing normalization | `exp14` | `*_shortcut_kfold5_*` |
+| Table 23: cost | `exp16` | `efficiency*` |
+| Fig. 5: rank displacement; Fig. 6: representations | `exp21`; `exp22`, `exp17` | `*_rankmigration_*`; `*_representations_*`, `*probe*` |
+| Fig. 10: purity threshold, structural counts | `exp23` | `purity_sweep.json` |
+| Tables 3, 24: edge-level audit | `exp25` | `results/recovery_audit*/` |
+| Tables 3, 25, Fig. 11: recovery across backbones, threshold grid | `exp26` | `results/paired_eval/*_{e2,e3grid,e1c}.*` |
+| Table 26: ConceptNet100k strata | `exp26`, `scripts/analyze_conceptnet_strata.py` | `results/paired_eval/*_e5.*`, `results/conceptnet_strata/` |
+| Table 27: Wikidata statements | `exp28` | `results/wikidata_statements/` |
+| Appendix G.7: schema cost ratio intervals | `exp26`, `scripts/schema_cost_ratio_intervals.py` | `results/paired_eval/*_scr.*`, `results/reporting/` |
+| Table 28: FLOCK replicates | `exp27`, `scripts/analyze_flock_replicates.py` | `results/flock_replicates/` |
+
+## Main findings
+
+* Renaming leaves every number unchanged. Reification lowers ULTRA's MRR by 17–55% on six of seven
+  graphs and changes its top-1 answer on 60–90% of queries; MOTIF and TRIX show similar sensitivity.
+* Where deleting the rewritten facts hurts, re-encoding them costs 0.8–1.3 times as much MRR as
+  deletion: schema cost ratio 0.98 [0.91, 1.05] on CoDExSmall, 0.82 [0.78, 0.86] on WN18RR and 1.31
+  [1.25, 1.37] on DBpedia100k. On FB15k-237 the Freebase-style expansion costs about 17% relative MRR,
+  three to four times the deletion cost.
+* Sensitivity to global inversion has an identified cause, an asymmetry in ULTRA's query conditioning.
+  Seeding the relation encoder at the relation that is read restores agreement to 0.999–1.000.
+* FLOCK, at a reduced walk budget, loses less agreement relative to its own resampling level than
+  ULTRA. At its published budget on CoDExSmall, reification still shifts its top-1 distribution beyond
+  resampling (excess total variation +0.106 [+0.087, +0.125]; renaming +0.008 [−0.003, +0.019]). The
+  published budgets for the larger graphs were not run.
+* A consistency objective does not consistently improve on plain augmentation at the settings tested.
+* Normalization often restores near-original predictions: at `s = 1` agreement is 0.998–1.000 for all
+  three message-passing models, and at `s = 2` it is lower where single-occurrence mediators remain
+  (0.91–0.97 for MOTIF on CoDExSmall, 0.94–0.96 for ULTRA on AristoV4).
+* Near-original predictions do not mean an identical graph. The edge-level audit finds exact recovery
+  on 44 of 148 rewritten instances at the default setting; all eight untouched graphs are unchanged.
+  On path-shaped views the baseline normalizer treats some original entities as mediators, which
+  position-indexed purity avoids. Composed path expansion is recovered by no rule.
+* Agreement is flat for `tau` between 0.5 and 0.9 on three graphs. `tau = 0` fails on WN18RR and
+  DBpedia100k and `tau = 1` fails on shared-role and mixed views.
+* On WD50K in Wikidata's statement-node layout the normalizer recovers only part of the loss (MRR
+  0.290 direct, 0.190 with statement nodes, 0.255 normalized); statements with qualifiers match
+  neither motif.
+* On ConceptNet100k reification raises MRR, but matched noise raises it almost as much and the gain is
+  confined to high-degree answers. Our original-view value (0.061) is below the published 0.082 for a
+  reason we have not found.
 
 ## Third-party code
 
