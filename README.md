@@ -16,10 +16,8 @@ The repository contains
 
 ## Method
 
-![Method overview](assets/fig_method.png)
-
 1. A link-prediction query is asked on a graph in its original encoding.
-2. The background facts are rewritten into an equivalent encoding. The example shows reification:
+2. The background facts are rewritten into an equivalent encoding. Under reification, for example,
    each fact becomes a new mediator node with a subject edge and an object edge, so the same
    evidence is now two hops away.
 3. A frozen KGFM scores the query on both graphs.
@@ -28,7 +26,7 @@ The repository contains
 5. A structural normalizer collapses mediator patterns that pass a support test and a relation-purity
    test, and the model is scored again on the normalized graph.
 
-The bottom row shows the encodings of the same three facts that the study covers: renamed relations
+The encodings covered by the study are renamed relations
 (a control that must leave the answers unchanged), inverted relations, reified facts, and the
 mediator ("CVT") layout that Freebase used before FB15k-237 collapsed it.
 
@@ -74,7 +72,6 @@ scripts/          run scripts, aggregation, table and figure generation
 tests/            unit tests for rewrites, normalizer and purity rules
 results/          result files, generated tables and figures (see "Result files")
 third_party/      patches for the backbone repositories (fetched by a script)
-assets/           the method figure above
 ```
 
 ## Setup
