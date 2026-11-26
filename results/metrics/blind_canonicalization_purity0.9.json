@@ -1,0 +1,87 @@
+{
+  "CoDExSmall": {
+    "original_mrr": 0.47163113951683044,
+    "eval_kept": 1828,
+    "eval_total": 1828,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.47163113951683044,
+      "delta_mrr": 0.0,
+      "ci_low": -2.9802322387695312e-08,
+      "ci_high": 5.960464477539063e-08,
+      "evc": 1.0,
+      "collapsed_nodes": 0
+    },
+    "seconds": 22.1
+  },
+  "ConceptNet100k": {
+    "original_mrr": 0.0613524504005909,
+    "eval_kept": 1200,
+    "eval_total": 1200,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.06137328967452049,
+      "delta_mrr": 2.0839273929595947e-05,
+      "ci_low": 0.0,
+      "ci_high": 6.250664591789246e-05,
+      "evc": 0.9995833039283752,
+      "collapsed_nodes": 0
+    },
+    "seconds": 94.2
+  },
+  "WN18RR": {
+    "original_mrr": 0.3709509074687958,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.3709512948989868,
+      "delta_mrr": 3.8743019104003906e-07,
+      "ci_low": 0.0,
+      "ci_high": 1.1920928955078125e-06,
+      "evc": 0.9994999766349792,
+      "collapsed_nodes": 0
+    },
+    "seconds": 111.7
+  },
+  "DBpedia100k": {
+    "original_mrr": 0.39811840653419495,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.3982815146446228,
+      "delta_mrr": 0.00016310811042785645,
+      "ci_low": -1.0609626770019531e-05,
+      "ci_high": 0.0005013346672058105,
+      "evc": 0.9987499713897705,
+      "collapsed_nodes": 0
+    },
+    "seconds": 503.2
+  },
+  "AristoV4": {
+    "original_mrr": 0.18822096288204193,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.18822096288204193,
+      "delta_mrr": 0.0,
+      "ci_low": -1.4901161193847656e-08,
+      "ci_high": 1.4901161193847656e-08,
+      "evc": 0.9992499947547913,
+      "collapsed_nodes": 0
+    },
+    "seconds": 1812.1
+  }
+}

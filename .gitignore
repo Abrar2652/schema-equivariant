@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+logs/
+data/
+third_party/ultra/kg-datasets/
+third_party/flock/output-entity/
+*.so
+*.egg-info/
+build/
+third_party/ultra/
+third_party/motif/
+third_party/trix/
+third_party/flock/

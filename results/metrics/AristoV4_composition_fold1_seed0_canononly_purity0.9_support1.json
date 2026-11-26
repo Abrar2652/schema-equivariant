@@ -1,0 +1,62 @@
+{
+  "dataset": "AristoV4",
+  "fold": 1,
+  "steps": 1200,
+  "records": {
+    "zeroshot": {
+      "original": 0.5064639449119568,
+      "depth1": {
+        "mrr": 0.3254241943359375,
+        "evc": 0.11833333224058151
+      },
+      "depth2": {
+        "mrr": 0.25042057037353516,
+        "evc": 0.07333333045244217
+      },
+      "depth3": {
+        "mrr": 0.25025445222854614,
+        "evc": 0.07833333313465118
+      }
+    },
+    "canon x1 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.50815749168396,
+        "evc": 1.0,
+        "nodes_after": 44949,
+        "eval_kept": 299
+      },
+      "depth2": {
+        "mrr": 0.3265118896961212,
+        "evc": 0.11705685406923294,
+        "nodes_after": 238899,
+        "eval_kept": 299
+      },
+      "depth3": {
+        "mrr": 0.25125738978385925,
+        "evc": 0.07190635800361633,
+        "nodes_after": 626799,
+        "eval_kept": 299
+      }
+    },
+    "canon fixed-pt/purity0.9/support1 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.50815749168396,
+        "evc": 1.0,
+        "nodes_after": 44949,
+        "eval_kept": 299
+      },
+      "depth2": {
+        "mrr": 0.50815749168396,
+        "evc": 1.0,
+        "nodes_after": 44949,
+        "eval_kept": 299
+      },
+      "depth3": {
+        "mrr": 0.50815749168396,
+        "evc": 1.0,
+        "nodes_after": 44949,
+        "eval_kept": 299
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "CoDExSmall": {
+    "num_nodes": 2034,
+    "num_triples": 32888,
+    "candidates": 0,
+    "keys_with_support": 0,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "ConceptNet100k": {
+    "num_nodes": 78334,
+    "num_triples": 100000,
+    "candidates": 2752,
+    "keys_with_support": 251,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "DBpedia100k": {
+    "num_nodes": 99604,
+    "num_triples": 597572,
+    "candidates": 6206,
+    "keys_with_support": 436,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "AristoV4": {
+    "num_nodes": 44949,
+    "num_triples": 242567,
+    "candidates": 4765,
+    "keys_with_support": 407,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "Hetionet": {
+    "num_nodes": 45158,
+    "num_triples": 2025177,
+    "candidates": 106,
+    "keys_with_support": 10,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "YAGO310": {
+    "num_nodes": 123182,
+    "num_triples": 1079040,
+    "candidates": 7043,
+    "keys_with_support": 61,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "WN18RR": {
+    "num_nodes": 40943,
+    "num_triples": 86835,
+    "candidates": 10128,
+    "keys_with_support": 47,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  },
+  "FB15k237": {
+    "num_nodes": 14541,
+    "num_triples": 272115,
+    "candidates": 180,
+    "keys_with_support": 32,
+    "keys_accepted_support_and_purity": 0,
+    "accepted_keys_touching_genuine_nodes": 0,
+    "genuine_nodes_under_accepted_keys": 0,
+    "nodes_under_accepted_keys": 0
+  }
+}

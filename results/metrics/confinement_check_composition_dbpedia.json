@@ -1,0 +1,48 @@
+{
+  "DBpedia100k": {
+    "0": {
+      "depth1": {
+        "num_nodes": 577567,
+        "num_triples": 1075535,
+        "candidates": 479591,
+        "keys_with_support": 394,
+        "keys_accepted_support_and_purity": 287,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 477960
+      },
+      "depth2": {
+        "num_nodes": 1533493,
+        "num_triples": 2031461,
+        "candidates": 957554,
+        "keys_with_support": 681,
+        "keys_accepted_support_and_purity": 574,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 955920
+      }
+    },
+    "1": {
+      "depth1": {
+        "num_nodes": 578033,
+        "num_triples": 1076001,
+        "candidates": 479456,
+        "keys_with_support": 471,
+        "keys_accepted_support_and_purity": 371,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 478402
+      },
+      "depth2": {
+        "num_nodes": 1534891,
+        "num_triples": 2032859,
+        "candidates": 957885,
+        "keys_with_support": 842,
+        "keys_accepted_support_and_purity": 742,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 956804
+      }
+    }
+  }
+}

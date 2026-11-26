@@ -1,0 +1,17 @@
+{
+  "dataset": "CoDExSmall",
+  "n_queries": 200,
+  "score_matrix": [
+    400,
+    2034
+  ],
+  "max_abs_diff": 2.0503997802734375e-05,
+  "mean_abs_diff": 7.319045385882449e-07,
+  "frac_entries_exactly_equal": 0.25609390363815143,
+  "frac_entries_within_1e-5": 0.9996152900688299,
+  "frac_queries_same_argmax": 1.0,
+  "score_scale_mean_abs": 6.724028185255663,
+  "mrr_original": 0.4703517556190491,
+  "mrr_inverted": 0.4703517556190491,
+  "evc": 1.0
+}

@@ -1,0 +1,460 @@
+AristoV4      MIXED            A s=1 iterate_cap6  exact 0/10 miss<= 0      spur<= 130    resid 48-260    genuine 24-130  stop converged passes 1
+AristoV4      MIXED            A s=1 single_pass   exact 0/10 miss<= 0      spur<= 130    resid 48-260    genuine 24-130  stop single passes 1
+AristoV4      MIXED            A s=2 iterate_cap6  exact 0/10 miss<= 62     spur<= 197    resid 12-211    genuine 2-75    stop converged passes 1
+AristoV4      MIXED            A s=2 single_pass   exact 0/10 miss<= 62     spur<= 197    resid 12-211    genuine 2-75    stop single passes 1
+AristoV4      MIXED            B s=1 iterate_cap6  exact 0/10 miss<= 0      spur<= 130    resid 48-260    genuine 24-130  stop converged passes 1
+AristoV4      MIXED            B s=1 single_pass   exact 0/10 miss<= 0      spur<= 130    resid 48-260    genuine 24-130  stop single passes 1
+AristoV4      MIXED            B s=2 iterate_cap6  exact 0/10 miss<= 62     spur<= 197    resid 12-211    genuine 2-75    stop converged passes 1
+AristoV4      MIXED            B s=2 single_pass   exact 0/10 miss<= 62     spur<= 197    resid 12-211    genuine 2-75    stop single passes 1
+AristoV4      MIXED            C s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      MIXED            C s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      MIXED            C s=2 iterate_cap6  exact 0/10 miss<= 62     spur<= 124    resid 8-62      genuine 0-0     stop converged passes 1
+AristoV4      MIXED            C s=2 single_pass   exact 0/10 miss<= 62     spur<= 124    resid 8-62      genuine 0-0     stop single passes 1
+AristoV4      PATH             A s=1 iterate_cap6  exact 0/5 miss<= 1      spur<= 870    resid 1410-1740 genuine 705-870 stop converged passes 1
+AristoV4      PATH             A s=1 single_pass   exact 0/5 miss<= 1      spur<= 870    resid 1410-1740 genuine 705-870 stop single passes 1
+AristoV4      PATH             A s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 502    resid 558-779   genuine 243-352 stop converged passes 1
+AristoV4      PATH             A s=2 single_pass   exact 0/5 miss<= 75     spur<= 502    resid 558-779   genuine 243-352 stop single passes 1
+AristoV4      PATH             B s=1 iterate_cap6  exact 0/5 miss<= 1      spur<= 870    resid 1410-1740 genuine 705-870 stop converged passes 1
+AristoV4      PATH             B s=1 single_pass   exact 0/5 miss<= 1      spur<= 870    resid 1410-1740 genuine 705-870 stop single passes 1
+AristoV4      PATH             B s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 502    resid 558-779   genuine 243-352 stop converged passes 1
+AristoV4      PATH             B s=2 single_pass   exact 0/5 miss<= 75     spur<= 502    resid 558-779   genuine 243-352 stop single passes 1
+AristoV4      PATH             C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      PATH             C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      PATH             C s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      PATH             C s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2               A s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2               A s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2               B s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2               B s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2               C s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2               C s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        A s=1 iterate_cap6  exact 2/2 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        A s=1 single_pass   exact 0/2 miss<= 194755 spur<= 389510 resid 193950-194755 genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        A s=2 iterate_cap6  exact 0/2 miss<= 74     spur<= 296    resid 216-222   genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        A s=2 single_pass   exact 0/2 miss<= 194755 spur<= 389654 resid 194098-194899 genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        B s=1 iterate_cap6  exact 2/2 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        B s=1 single_pass   exact 0/2 miss<= 194755 spur<= 389510 resid 193950-194755 genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        B s=2 iterate_cap6  exact 0/2 miss<= 74     spur<= 296    resid 216-222   genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        B s=2 single_pass   exact 0/2 miss<= 194755 spur<= 389654 resid 194098-194899 genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        C s=1 single_pass   exact 0/1 miss<= 193950 spur<= 387900 resid 193950-193950 genuine 0-0     stop single passes 1
+AristoV4      T2_depth2        C s=2 iterate_cap6  exact 0/1 miss<= 74     spur<= 296    resid 222-222   genuine 0-0     stop converged passes 2
+AristoV4      T2_depth2        C s=2 single_pass   exact 0/1 miss<= 193950 spur<= 388048 resid 194098-194098 genuine 0-0     stop single passes 1
+AristoV4      T2_depth3        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+AristoV4      T2_depth3        A s=1 single_pass   exact 0/1 miss<= 193950 spur<= 775800 resid 581850-581850 genuine 0-0     stop single passes 1
+AristoV4      T2_depth3        A s=2 iterate_cap6  exact 0/1 miss<= 74     spur<= 592    resid 518-518   genuine 0-0     stop converged passes 3
+AristoV4      T2_depth3        A s=2 single_pass   exact 0/1 miss<= 193950 spur<= 776096 resid 582146-582146 genuine 0-0     stop single passes 1
+AristoV4      T2_depth3        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+AristoV4      T2_depth3        B s=1 single_pass   exact 0/1 miss<= 193950 spur<= 775800 resid 581850-581850 genuine 0-0     stop single passes 1
+AristoV4      T2_depth3        B s=2 iterate_cap6  exact 0/1 miss<= 74     spur<= 592    resid 518-518   genuine 0-0     stop converged passes 3
+AristoV4      T2_depth3        B s=2 single_pass   exact 0/1 miss<= 193950 spur<= 776096 resid 582146-582146 genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     A s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     A s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     B s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     B s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+AristoV4      T2_roleshare     C s=2 iterate_cap6  exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop converged passes 1
+AristoV4      T2_roleshare     C s=2 single_pass   exact 0/5 miss<= 75     spur<= 150    resid 11-75     genuine 0-0     stop single passes 1
+AristoV4      untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+AristoV4      untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+AristoV4      untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+AristoV4      untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+AristoV4      untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+AristoV4      untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+AristoV4      untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    MIXED            A s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            A s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    MIXED            A s=2 iterate_cap6  exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            A s=2 single_pass   exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    MIXED            B s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            B s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    MIXED            B s=2 iterate_cap6  exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            B s=2 single_pass   exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    MIXED            C s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            C s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    MIXED            C s=2 iterate_cap6  exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    MIXED            C s=2 single_pass   exact 2/10 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             A s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             A s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             B s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             B s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    PATH             C s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    PATH             C s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2               A s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               A s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2               B s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               B s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2               C s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2               C s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        A s=1 single_pass   exact 0/5 miss<= 27499  spur<= 54998  resid 22691-27499 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        A s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 12     resid 0-9       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        A s=2 single_pass   exact 0/5 miss<= 27499  spur<= 54998  resid 22697-27499 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        B s=1 single_pass   exact 0/5 miss<= 27499  spur<= 54998  resid 22691-27499 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        B s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 12     resid 0-9       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        B s=2 single_pass   exact 0/5 miss<= 27499  spur<= 54998  resid 22697-27499 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        C s=1 single_pass   exact 0/1 miss<= 26771  spur<= 53542  resid 26771-26771 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth2        C s=2 iterate_cap6  exact 0/1 miss<= 3      spur<= 12     resid 9-9       genuine 0-0     stop converged passes 2
+CoDExSmall    T2_depth2        C s=2 single_pass   exact 0/1 miss<= 26771  spur<= 53548  resid 26777-26777 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth3        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+CoDExSmall    T2_depth3        A s=1 single_pass   exact 0/1 miss<= 26771  spur<= 107084 resid 80313-80313 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth3        A s=2 iterate_cap6  exact 0/1 miss<= 3      spur<= 24     resid 21-21     genuine 0-0     stop converged passes 3
+CoDExSmall    T2_depth3        A s=2 single_pass   exact 0/1 miss<= 26771  spur<= 107096 resid 80325-80325 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth3        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+CoDExSmall    T2_depth3        B s=1 single_pass   exact 0/1 miss<= 26771  spur<= 107084 resid 80313-80313 genuine 0-0     stop single passes 1
+CoDExSmall    T2_depth3        B s=2 iterate_cap6  exact 0/1 miss<= 3      spur<= 24     resid 21-21     genuine 0-0     stop converged passes 3
+CoDExSmall    T2_depth3        B s=2 single_pass   exact 0/1 miss<= 26771  spur<= 107096 resid 80325-80325 genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     A s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     A s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     B s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     B s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+CoDExSmall    T2_roleshare     C s=2 iterate_cap6  exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop converged passes 1
+CoDExSmall    T2_roleshare     C s=2 single_pass   exact 1/5 miss<= 3      spur<= 6      resid 0-3       genuine 0-0     stop single passes 1
+CoDExSmall    untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+CoDExSmall    untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+CoDExSmall    untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kT2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+ConceptNet100kT2               A s=2 iterate_cap6  exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               A s=2 single_pass   exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop single passes 1
+ConceptNet100kT2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+ConceptNet100kT2               B s=2 iterate_cap6  exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               B s=2 single_pass   exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop single passes 1
+ConceptNet100kT2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+ConceptNet100kT2               C s=2 iterate_cap6  exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop converged passes 1
+ConceptNet100kT2               C s=2 single_pass   exact 1/5 miss<= 2      spur<= 4      resid 0-2       genuine 0-0     stop single passes 1
+ConceptNet100kuntouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kuntouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kuntouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kuntouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kuntouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+ConceptNet100kuntouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+ConceptNet100kuntouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+DBpedia100k   MIXED            A s=1 iterate_cap6  exact 0/10 miss<= 6      spur<= 342    resid 38-672    genuine 40-358  stop cap passes 6
+DBpedia100k   MIXED            A s=1 single_pass   exact 0/10 miss<= 6      spur<= 337    resid 38-672    genuine 19-337  stop single passes 1
+DBpedia100k   MIXED            A s=2 iterate_cap6  exact 0/10 miss<= 23     spur<= 359    resid 34-664    genuine 8-323   stop converged passes 1
+DBpedia100k   MIXED            A s=2 single_pass   exact 0/10 miss<= 23     spur<= 359    resid 34-664    genuine 8-323   stop single passes 1
+DBpedia100k   MIXED            B s=1 iterate_cap6  exact 0/10 miss<= 6      spur<= 342    resid 38-672    genuine 40-358  stop cap passes 6
+DBpedia100k   MIXED            B s=1 single_pass   exact 0/10 miss<= 6      spur<= 337    resid 38-672    genuine 19-337  stop single passes 1
+DBpedia100k   MIXED            B s=2 iterate_cap6  exact 0/10 miss<= 27     spur<= 361    resid 34-664    genuine 10-325  stop converged passes 1,2
+DBpedia100k   MIXED            B s=2 single_pass   exact 0/10 miss<= 23     spur<= 359    resid 34-664    genuine 8-323   stop single passes 1
+DBpedia100k   MIXED            C s=1 iterate_cap6  exact 0/10 miss<= 2      spur<= 4      resid 0-2       genuine 2-12    stop cap,converged passes 2,6
+DBpedia100k   MIXED            C s=1 single_pass   exact 2/10 miss<= 2      spur<= 2      resid 0-2       genuine 0-2     stop single passes 1
+DBpedia100k   MIXED            C s=2 iterate_cap6  exact 0/10 miss<= 23     spur<= 46     resid 2-23      genuine 0-0     stop converged passes 1
+DBpedia100k   MIXED            C s=2 single_pass   exact 0/10 miss<= 23     spur<= 46     resid 2-23      genuine 0-0     stop single passes 1
+DBpedia100k   PATH             A s=1 iterate_cap6  exact 0/5 miss<= 7      spur<= 1207   resid 1734-2384 genuine 898-1223 stop cap passes 6
+DBpedia100k   PATH             A s=1 single_pass   exact 0/5 miss<= 7      spur<= 1202   resid 1734-2384 genuine 877-1202 stop single passes 1
+DBpedia100k   PATH             A s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 1083   resid 1459-2072 genuine 725-1032 stop converged passes 1
+DBpedia100k   PATH             A s=2 single_pass   exact 0/5 miss<= 27     spur<= 1083   resid 1459-2072 genuine 725-1032 stop single passes 1
+DBpedia100k   PATH             B s=1 iterate_cap6  exact 0/5 miss<= 7      spur<= 1207   resid 1734-2384 genuine 898-1223 stop cap passes 6
+DBpedia100k   PATH             B s=1 single_pass   exact 0/5 miss<= 7      spur<= 1202   resid 1734-2384 genuine 877-1202 stop single passes 1
+DBpedia100k   PATH             B s=2 iterate_cap6  exact 0/5 miss<= 31     spur<= 1085   resid 1459-2072 genuine 727-1034 stop converged passes 1,2
+DBpedia100k   PATH             B s=2 single_pass   exact 0/5 miss<= 27     spur<= 1083   resid 1459-2072 genuine 725-1034 stop single passes 1
+DBpedia100k   PATH             C s=1 iterate_cap6  exact 0/5 miss<= 2      spur<= 4      resid 0-2       genuine 12-12   stop cap passes 6
+DBpedia100k   PATH             C s=1 single_pass   exact 0/5 miss<= 2      spur<= 2      resid 0-2       genuine 2-2     stop single passes 1
+DBpedia100k   PATH             C s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop converged passes 1
+DBpedia100k   PATH             C s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop single passes 1
+DBpedia100k   T2               A s=1 iterate_cap6  exact 0/5 miss<= 6      spur<= 5      resid 0-0       genuine 21-25   stop cap passes 6
+DBpedia100k   T2               A s=1 single_pass   exact 4/5 miss<= 6      spur<= 5      resid 0-0       genuine 0-5     stop single passes 1
+DBpedia100k   T2               A s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop converged passes 1
+DBpedia100k   T2               A s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop single passes 1
+DBpedia100k   T2               B s=1 iterate_cap6  exact 0/5 miss<= 6      spur<= 5      resid 0-0       genuine 21-25   stop cap passes 6
+DBpedia100k   T2               B s=1 single_pass   exact 4/5 miss<= 6      spur<= 5      resid 0-0       genuine 0-5     stop single passes 1
+DBpedia100k   T2               B s=2 iterate_cap6  exact 0/5 miss<= 31     spur<= 56     resid 3-27      genuine 2-2     stop converged passes 1,2
+DBpedia100k   T2               B s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-2     stop single passes 1
+DBpedia100k   T2               C s=1 iterate_cap6  exact 0/5 miss<= 2      spur<= 2      resid 0-0       genuine 10-12   stop cap passes 6
+DBpedia100k   T2               C s=1 single_pass   exact 4/5 miss<= 2      spur<= 2      resid 0-0       genuine 0-2     stop single passes 1
+DBpedia100k   T2               C s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop converged passes 1
+DBpedia100k   T2               C s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        A s=1 iterate_cap6  exact 0/2 miss<= 6      spur<= 5      resid 0-0       genuine 17-17   stop cap passes 6
+DBpedia100k   T2_depth2        A s=1 single_pass   exact 0/2 miss<= 478429 spur<= 956858 resid 478370-478429 genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        A s=2 iterate_cap6  exact 0/2 miss<= 27     spur<= 108    resid 78-81     genuine 0-0     stop converged passes 2
+DBpedia100k   T2_depth2        A s=2 single_pass   exact 0/2 miss<= 478429 spur<= 956912 resid 478422-478483 genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        B s=1 iterate_cap6  exact 0/2 miss<= 6      spur<= 5      resid 0-0       genuine 17-17   stop cap passes 6
+DBpedia100k   T2_depth2        B s=1 single_pass   exact 0/2 miss<= 478429 spur<= 956858 resid 478370-478429 genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        B s=2 iterate_cap6  exact 0/2 miss<= 31     spur<= 110    resid 78-81     genuine 2-2     stop converged passes 3
+DBpedia100k   T2_depth2        B s=2 single_pass   exact 0/2 miss<= 478429 spur<= 956912 resid 478422-478483 genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        C s=1 iterate_cap6  exact 0/1 miss<= 2      spur<= 2      resid 0-0       genuine 8-8     stop cap passes 6
+DBpedia100k   T2_depth2        C s=1 single_pass   exact 0/1 miss<= 478429 spur<= 956858 resid 478429-478429 genuine 0-0     stop single passes 1
+DBpedia100k   T2_depth2        C s=2 iterate_cap6  exact 0/1 miss<= 27     spur<= 108    resid 81-81     genuine 0-0     stop converged passes 2
+DBpedia100k   T2_depth2        C s=2 single_pass   exact 0/1 miss<= 478429 spur<= 956912 resid 478483-478483 genuine 0-0     stop single passes 1
+DBpedia100k   T2_roleshare     A s=1 iterate_cap6  exact 0/5 miss<= 6      spur<= 5      resid 0-0       genuine 21-25   stop cap passes 6
+DBpedia100k   T2_roleshare     A s=1 single_pass   exact 4/5 miss<= 6      spur<= 5      resid 0-0       genuine 0-5     stop single passes 1
+DBpedia100k   T2_roleshare     A s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop converged passes 1
+DBpedia100k   T2_roleshare     A s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop single passes 1
+DBpedia100k   T2_roleshare     B s=1 iterate_cap6  exact 0/5 miss<= 6      spur<= 5      resid 0-0       genuine 21-25   stop cap passes 6
+DBpedia100k   T2_roleshare     B s=1 single_pass   exact 4/5 miss<= 6      spur<= 5      resid 0-0       genuine 0-5     stop single passes 1
+DBpedia100k   T2_roleshare     B s=2 iterate_cap6  exact 0/5 miss<= 31     spur<= 56     resid 3-27      genuine 2-2     stop converged passes 1,2
+DBpedia100k   T2_roleshare     B s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-2     stop single passes 1
+DBpedia100k   T2_roleshare     C s=1 iterate_cap6  exact 0/5 miss<= 2      spur<= 2      resid 0-0       genuine 10-12   stop cap passes 6
+DBpedia100k   T2_roleshare     C s=1 single_pass   exact 4/5 miss<= 2      spur<= 2      resid 0-0       genuine 0-2     stop single passes 1
+DBpedia100k   T2_roleshare     C s=2 iterate_cap6  exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop converged passes 1
+DBpedia100k   T2_roleshare     C s=2 single_pass   exact 0/5 miss<= 27     spur<= 54     resid 3-27      genuine 0-0     stop single passes 1
+DBpedia100k   untouched        A s=1 iterate_cap6  exact 0/1 miss<= 6      spur<= 5      resid 0-0       genuine 25-25   stop cap passes 6
+DBpedia100k   untouched        A s=1 single_pass   exact 0/1 miss<= 6      spur<= 5      resid 0-0       genuine 5-5     stop single passes 1
+DBpedia100k   untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+DBpedia100k   untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+DBpedia100k   untouched        B s=1 iterate_cap6  exact 0/1 miss<= 6      spur<= 5      resid 0-0       genuine 25-25   stop cap passes 6
+DBpedia100k   untouched        B s=1 single_pass   exact 0/1 miss<= 6      spur<= 5      resid 0-0       genuine 5-5     stop single passes 1
+DBpedia100k   untouched        B s=2 iterate_cap6  exact 0/1 miss<= 4      spur<= 2      resid 0-0       genuine 2-2     stop converged passes 1
+DBpedia100k   untouched        B s=2 single_pass   exact 0/1 miss<= 4      spur<= 2      resid 0-0       genuine 2-2     stop single passes 1
+DBpedia100k   untouched        C s=1 iterate_cap6  exact 0/1 miss<= 2      spur<= 2      resid 0-0       genuine 12-12   stop cap passes 6
+DBpedia100k   untouched        C s=1 single_pass   exact 0/1 miss<= 2      spur<= 2      resid 0-0       genuine 2-2     stop single passes 1
+DBpedia100k   untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+DBpedia100k   untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      FB_CVT_expansion A s=1 iterate_cap6  exact 0/5 miss<= 0      spur<= 11     resid 10-22     genuine 5-11    stop converged passes 1
+FB15k237      FB_CVT_expansion A s=1 single_pass   exact 0/5 miss<= 0      spur<= 11     resid 10-22     genuine 5-11    stop single passes 1
+FB15k237      FB_CVT_expansion A s=2 iterate_cap6  exact 1/5 miss<= 0      spur<= 4      resid 0-8       genuine 0-4     stop converged passes 1
+FB15k237      FB_CVT_expansion A s=2 single_pass   exact 1/5 miss<= 0      spur<= 4      resid 0-8       genuine 0-4     stop single passes 1
+FB15k237      FB_CVT_expansion B s=1 iterate_cap6  exact 0/5 miss<= 0      spur<= 11     resid 10-22     genuine 5-11    stop converged passes 1
+FB15k237      FB_CVT_expansion B s=1 single_pass   exact 0/5 miss<= 0      spur<= 11     resid 10-22     genuine 5-11    stop single passes 1
+FB15k237      FB_CVT_expansion B s=2 iterate_cap6  exact 1/5 miss<= 0      spur<= 4      resid 0-8       genuine 0-4     stop converged passes 1
+FB15k237      FB_CVT_expansion B s=2 single_pass   exact 1/5 miss<= 0      spur<= 4      resid 0-8       genuine 0-4     stop single passes 1
+FB15k237      FB_CVT_expansion C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      FB_CVT_expansion C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      FB_CVT_expansion C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      FB_CVT_expansion C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               A s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               A s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               B s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               B s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      T2               C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+FB15k237      T2               C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+FB15k237      untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+FB15k237      untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+FB15k237      untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      MIXED            A s=1 iterate_cap6  exact 6/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop converged passes 1
+Hetionet      MIXED            A s=1 single_pass   exact 6/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop single passes 1
+Hetionet      MIXED            A s=2 iterate_cap6  exact 9/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop converged passes 1
+Hetionet      MIXED            A s=2 single_pass   exact 9/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop single passes 1
+Hetionet      MIXED            B s=1 iterate_cap6  exact 6/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop converged passes 1
+Hetionet      MIXED            B s=1 single_pass   exact 6/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop single passes 1
+Hetionet      MIXED            B s=2 iterate_cap6  exact 9/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop converged passes 1
+Hetionet      MIXED            B s=2 single_pass   exact 9/10 miss<= 0      spur<= 6      resid 0-12      genuine 0-6     stop single passes 1
+Hetionet      MIXED            C s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      MIXED            C s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      MIXED            C s=2 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      MIXED            C s=2 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               A s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               A s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               B s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               B s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2               C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+Hetionet      T2               C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+Hetionet      T2_depth2        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+Hetionet      T2_depth2        A s=1 single_pass   exact 0/1 miss<= 1551503 spur<= 3103006 resid 1551503-1551503 genuine 0-0     stop single passes 1
+Hetionet      T2_depth2        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+Hetionet      T2_depth2        A s=2 single_pass   exact 0/1 miss<= 1551503 spur<= 3103006 resid 1551503-1551503 genuine 0-0     stop single passes 1
+Hetionet      T2_depth2        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+Hetionet      T2_depth2        B s=1 single_pass   exact 0/1 miss<= 1551503 spur<= 3103006 resid 1551503-1551503 genuine 0-0     stop single passes 1
+Hetionet      T2_depth2        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+Hetionet      T2_depth2        B s=2 single_pass   exact 0/1 miss<= 1551503 spur<= 3103006 resid 1551503-1551503 genuine 0-0     stop single passes 1
+Hetionet      untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+Hetionet      untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+Hetionet      untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        MIXED            A s=1 iterate_cap6  exact 0/10 miss<= 0      spur<= 1961   resid 6-3840    genuine 3-1961  stop converged passes 1
+WN18RR        MIXED            A s=1 single_pass   exact 0/10 miss<= 0      spur<= 1961   resid 6-3840    genuine 3-1961  stop single passes 1
+WN18RR        MIXED            A s=2 iterate_cap6  exact 0/10 miss<= 0      spur<= 1960   resid 6-3839    genuine 3-1960  stop converged passes 1
+WN18RR        MIXED            A s=2 single_pass   exact 0/10 miss<= 0      spur<= 1960   resid 6-3839    genuine 3-1960  stop single passes 1
+WN18RR        MIXED            B s=1 iterate_cap6  exact 0/10 miss<= 0      spur<= 1961   resid 6-3840    genuine 3-1961  stop converged passes 1
+WN18RR        MIXED            B s=1 single_pass   exact 0/10 miss<= 0      spur<= 1961   resid 6-3840    genuine 3-1961  stop single passes 1
+WN18RR        MIXED            B s=2 iterate_cap6  exact 0/10 miss<= 0      spur<= 1960   resid 6-3839    genuine 3-1960  stop converged passes 1
+WN18RR        MIXED            B s=2 single_pass   exact 0/10 miss<= 0      spur<= 1960   resid 6-3839    genuine 3-1960  stop single passes 1
+WN18RR        MIXED            C s=1 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        MIXED            C s=1 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        MIXED            C s=2 iterate_cap6  exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        MIXED            C s=2 single_pass   exact 10/10 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        PATH             A s=1 iterate_cap6  exact 0/5 miss<= 0      spur<= 7196   resid 2959-14100 genuine 1489-7196 stop converged passes 1
+WN18RR        PATH             A s=1 single_pass   exact 0/5 miss<= 0      spur<= 7196   resid 2959-14100 genuine 1489-7196 stop single passes 1
+WN18RR        PATH             A s=2 iterate_cap6  exact 0/5 miss<= 0      spur<= 7192   resid 2939-14092 genuine 1479-7192 stop converged passes 1
+WN18RR        PATH             A s=2 single_pass   exact 0/5 miss<= 0      spur<= 7192   resid 2939-14092 genuine 1479-7192 stop single passes 1
+WN18RR        PATH             B s=1 iterate_cap6  exact 0/5 miss<= 0      spur<= 7196   resid 2959-14100 genuine 1489-7196 stop converged passes 1
+WN18RR        PATH             B s=1 single_pass   exact 0/5 miss<= 0      spur<= 7196   resid 2959-14100 genuine 1489-7196 stop single passes 1
+WN18RR        PATH             B s=2 iterate_cap6  exact 0/5 miss<= 0      spur<= 7192   resid 2939-14092 genuine 1479-7192 stop converged passes 1
+WN18RR        PATH             B s=2 single_pass   exact 0/5 miss<= 0      spur<= 7192   resid 2939-14092 genuine 1479-7192 stop single passes 1
+WN18RR        PATH             C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        PATH             C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        PATH             C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        PATH             C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               A s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               A s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               B s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               B s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2               C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2               C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        A s=1 single_pass   exact 0/5 miss<= 79795  spur<= 159590 resid 52039-79795 genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        A s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        A s=2 single_pass   exact 0/5 miss<= 79795  spur<= 159590 resid 52039-79795 genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        B s=1 single_pass   exact 0/5 miss<= 79795  spur<= 159590 resid 52039-79795 genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        B s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        B s=2 single_pass   exact 0/5 miss<= 79795  spur<= 159590 resid 52039-79795 genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        C s=1 single_pass   exact 0/1 miss<= 57120  spur<= 114240 resid 57120-57120 genuine 0-0     stop single passes 1
+WN18RR        T2_depth2        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 2
+WN18RR        T2_depth2        C s=2 single_pass   exact 0/1 miss<= 57120  spur<= 114240 resid 57120-57120 genuine 0-0     stop single passes 1
+WN18RR        T2_depth3        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+WN18RR        T2_depth3        A s=1 single_pass   exact 0/1 miss<= 57120  spur<= 228480 resid 171360-171360 genuine 0-0     stop single passes 1
+WN18RR        T2_depth3        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+WN18RR        T2_depth3        A s=2 single_pass   exact 0/1 miss<= 57120  spur<= 228480 resid 171360-171360 genuine 0-0     stop single passes 1
+WN18RR        T2_depth3        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+WN18RR        T2_depth3        B s=1 single_pass   exact 0/1 miss<= 57120  spur<= 228480 resid 171360-171360 genuine 0-0     stop single passes 1
+WN18RR        T2_depth3        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 3
+WN18RR        T2_depth3        B s=2 single_pass   exact 0/1 miss<= 57120  spur<= 228480 resid 171360-171360 genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     A s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     A s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     A s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     A s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     B s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     B s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     B s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     B s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     C s=1 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     C s=1 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        T2_roleshare     C s=2 iterate_cap6  exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 1
+WN18RR        T2_roleshare     C s=2 single_pass   exact 5/5 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 1
+WN18RR        untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+WN18RR        untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+WN18RR        untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        A s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        A s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        A s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        A s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        B s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        B s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        B s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        B s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        C s=1 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        C s=1 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+YAGO310       untouched        C s=2 iterate_cap6  exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop converged passes 0
+YAGO310       untouched        C s=2 single_pass   exact 1/1 miss<= 0      spur<= 0      resid 0-0       genuine 0-0     stop single passes 0
+
+E0 instances where A and B differ (s, tau=0.9):
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 0, 'seed': 0, 'support': 2, 'collapsed_first_pass_A': 333292, 'collapsed_first_pass_B': 333294, 'genuine_collapsed_A': 148, 'genuine_collapsed_B': 150, 'roles_shared_supported_and_unsupported': 181}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 0, 'seed': 1, 'support': 2, 'collapsed_first_pass_A': 317773, 'collapsed_first_pass_B': 317775, 'genuine_collapsed_A': 153, 'genuine_collapsed_B': 155, 'roles_shared_supported_and_unsupported': 158}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 1, 'seed': 0, 'support': 2, 'collapsed_first_pass_A': 426297, 'collapsed_first_pass_B': 426297, 'genuine_collapsed_A': 133, 'genuine_collapsed_B': 135, 'roles_shared_supported_and_unsupported': 141}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 1, 'seed': 1, 'support': 2, 'collapsed_first_pass_A': 406552, 'collapsed_first_pass_B': 406552, 'genuine_collapsed_A': 274, 'genuine_collapsed_B': 276, 'roles_shared_supported_and_unsupported': 170}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 2, 'seed': 0, 'support': 2, 'collapsed_first_pass_A': 398438, 'collapsed_first_pass_B': 398438, 'genuine_collapsed_A': 323, 'genuine_collapsed_B': 325, 'roles_shared_supported_and_unsupported': 157}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 2, 'seed': 1, 'support': 2, 'collapsed_first_pass_A': 348852, 'collapsed_first_pass_B': 348852, 'genuine_collapsed_A': 137, 'genuine_collapsed_B': 139, 'roles_shared_supported_and_unsupported': 174}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 3, 'seed': 0, 'support': 2, 'collapsed_first_pass_A': 430509, 'collapsed_first_pass_B': 430509, 'genuine_collapsed_A': 8, 'genuine_collapsed_B': 10, 'roles_shared_supported_and_unsupported': 150}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 3, 'seed': 1, 'support': 2, 'collapsed_first_pass_A': 410949, 'collapsed_first_pass_B': 410949, 'genuine_collapsed_A': 54, 'genuine_collapsed_B': 56, 'roles_shared_supported_and_unsupported': 162}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 4, 'seed': 0, 'support': 2, 'collapsed_first_pass_A': 385967, 'collapsed_first_pass_B': 385967, 'genuine_collapsed_A': 52, 'genuine_collapsed_B': 54, 'roles_shared_supported_and_unsupported': 164}
+   {'graph': 'DBpedia100k', 'view': 'MIXED', 'fold': 4, 'seed': 1, 'support': 2, 'collapsed_first_pass_A': 404875, 'collapsed_first_pass_B': 404875, 'genuine_collapsed_A': 13, 'genuine_collapsed_B': 15, 'roles_shared_supported_and_unsupported': 138}
+   {'graph': 'DBpedia100k', 'view': 'PATH', 'fold': 0, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478992, 'collapsed_first_pass_B': 478994, 'genuine_collapsed_A': 1032, 'genuine_collapsed_B': 1034, 'roles_shared_supported_and_unsupported': 286}
+   {'graph': 'DBpedia100k', 'view': 'PATH', 'fold': 1, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 479319, 'collapsed_first_pass_B': 479319, 'genuine_collapsed_A': 917, 'genuine_collapsed_B': 919, 'roles_shared_supported_and_unsupported': 301}
+   {'graph': 'DBpedia100k', 'view': 'PATH', 'fold': 2, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 479375, 'collapsed_first_pass_B': 479375, 'genuine_collapsed_A': 1031, 'genuine_collapsed_B': 1033, 'roles_shared_supported_and_unsupported': 289}
+   {'graph': 'DBpedia100k', 'view': 'PATH', 'fold': 3, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478054, 'collapsed_first_pass_B': 478054, 'genuine_collapsed_A': 725, 'genuine_collapsed_B': 727, 'roles_shared_supported_and_unsupported': 300}
+   {'graph': 'DBpedia100k', 'view': 'PATH', 'fold': 4, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478984, 'collapsed_first_pass_B': 478984, 'genuine_collapsed_A': 839, 'genuine_collapsed_B': 841, 'roles_shared_supported_and_unsupported': 288}
+   {'graph': 'DBpedia100k', 'view': 'T2', 'fold': 0, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 477960, 'collapsed_first_pass_B': 477962, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 50}
+   {'graph': 'DBpedia100k', 'view': 'T2', 'fold': 1, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478402, 'collapsed_first_pass_B': 478402, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 40}
+   {'graph': 'DBpedia100k', 'view': 'T2', 'fold': 2, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478344, 'collapsed_first_pass_B': 478344, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 53}
+   {'graph': 'DBpedia100k', 'view': 'T2', 'fold': 3, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 477329, 'collapsed_first_pass_B': 477329, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 50}
+   {'graph': 'DBpedia100k', 'view': 'T2', 'fold': 4, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478145, 'collapsed_first_pass_B': 478145, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 52}
+   {'graph': 'DBpedia100k', 'view': 'T2_depth2', 'fold': 1, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 956804, 'collapsed_first_pass_B': 956804, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 40}
+   {'graph': 'DBpedia100k', 'view': 'T2_depth2', 'fold': 2, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 956688, 'collapsed_first_pass_B': 956688, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 53}
+   {'graph': 'DBpedia100k', 'view': 'T2_roleshare', 'fold': 0, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 477960, 'collapsed_first_pass_B': 477962, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 30}
+   {'graph': 'DBpedia100k', 'view': 'T2_roleshare', 'fold': 1, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478402, 'collapsed_first_pass_B': 478402, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 25}
+   {'graph': 'DBpedia100k', 'view': 'T2_roleshare', 'fold': 2, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478344, 'collapsed_first_pass_B': 478344, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 40}
+   {'graph': 'DBpedia100k', 'view': 'T2_roleshare', 'fold': 3, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 477329, 'collapsed_first_pass_B': 477329, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 28}
+   {'graph': 'DBpedia100k', 'view': 'T2_roleshare', 'fold': 4, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 478145, 'collapsed_first_pass_B': 478145, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': 37}
+   {'graph': 'DBpedia100k', 'view': 'untouched', 'fold': None, 'seed': None, 'support': 2, 'collapsed_first_pass_A': 0, 'collapsed_first_pass_B': 2, 'genuine_collapsed_A': 0, 'genuine_collapsed_B': 2, 'roles_shared_supported_and_unsupported': None}
+
+A==B final graph on 284/312 instance-settings

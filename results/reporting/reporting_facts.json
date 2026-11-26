@@ -1,0 +1,692 @@
+{
+ "finetune_runs": [
+  {
+   "dataset": "CoDExSmall",
+   "fold": 0,
+   "seed": 0,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.29819256067276,
+   "T2_reified_seen": 0.26284557580947876,
+   "HELDOUT_mixed": 0.2750808000564575,
+   "HELDOUT_roleshare": 0.277251660823822,
+   "artifact": "CoDExSmall_schematrain_fold0_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 0,
+   "seed": 0,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.29330867528915405,
+   "T2_reified_seen": 0.2787526845932007,
+   "HELDOUT_mixed": 0.27947819232940674,
+   "HELDOUT_roleshare": 0.2782454490661621,
+   "artifact": "CoDExSmall_schematrain_fold0_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 0,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.2972646653652191,
+   "T2_reified_seen": 0.2762574851512909,
+   "HELDOUT_mixed": 0.27935951948165894,
+   "HELDOUT_roleshare": 0.2769518196582794,
+   "artifact": "CoDExSmall_schematrain_fold0_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 0,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.2986859679222107,
+   "T2_reified_seen": 0.27712759375572205,
+   "HELDOUT_mixed": 0.277731329202652,
+   "HELDOUT_roleshare": 0.27791374921798706,
+   "artifact": "CoDExSmall_schematrain_fold0_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 0,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.7987483739852905,
+   "T2_reified_seen": 0.527033269405365,
+   "HELDOUT_mixed": 0.6144425272941589,
+   "HELDOUT_roleshare": 0.527880847454071,
+   "artifact": "CoDExSmall_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 0,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.7748551964759827,
+   "T2_reified_seen": 0.5638377666473389,
+   "HELDOUT_mixed": 0.5900579690933228,
+   "HELDOUT_roleshare": 0.5178403854370117,
+   "artifact": "CoDExSmall_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.7936401963233948,
+   "T2_reified_seen": 0.5642166137695312,
+   "HELDOUT_mixed": 0.6055326461791992,
+   "HELDOUT_roleshare": 0.5372833013534546,
+   "artifact": "CoDExSmall_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.7658925652503967,
+   "T2_reified_seen": 0.5739150643348694,
+   "HELDOUT_mixed": 0.6137416958808899,
+   "HELDOUT_roleshare": 0.5512837171554565,
+   "artifact": "CoDExSmall_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 1,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.7987483739852905,
+   "T2_reified_seen": 0.527033269405365,
+   "HELDOUT_mixed": 0.5774210691452026,
+   "HELDOUT_roleshare": 0.527880847454071,
+   "artifact": "CoDExSmall_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 1,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.798551619052887,
+   "T2_reified_seen": 0.6194286942481995,
+   "HELDOUT_mixed": 0.6280228495597839,
+   "HELDOUT_roleshare": 0.5538443922996521,
+   "artifact": "CoDExSmall_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 1,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.7247583866119385,
+   "T2_reified_seen": 0.5205931067466736,
+   "HELDOUT_mixed": 0.531116783618927,
+   "HELDOUT_roleshare": 0.520828366279602,
+   "artifact": "CoDExSmall_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 1,
+   "seed": 1,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.7519202828407288,
+   "T2_reified_seen": 0.5729730129241943,
+   "HELDOUT_mixed": 0.5889016389846802,
+   "HELDOUT_roleshare": 0.5329819917678833,
+   "artifact": "CoDExSmall_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 2,
+   "seed": 0,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.5744858980178833,
+   "T2_reified_seen": 0.45259711146354675,
+   "HELDOUT_mixed": 0.5153292417526245,
+   "HELDOUT_roleshare": 0.4896136522293091,
+   "artifact": "CoDExSmall_schematrain_fold2_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 2,
+   "seed": 0,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.5779231786727905,
+   "T2_reified_seen": 0.543696403503418,
+   "HELDOUT_mixed": 0.5525563955307007,
+   "HELDOUT_roleshare": 0.5448057651519775,
+   "artifact": "CoDExSmall_schematrain_fold2_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 2,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.575602650642395,
+   "T2_reified_seen": 0.5412179827690125,
+   "HELDOUT_mixed": 0.5471706986427307,
+   "HELDOUT_roleshare": 0.5480898022651672,
+   "artifact": "CoDExSmall_schematrain_fold2_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 2,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.5804688930511475,
+   "T2_reified_seen": 0.5436879396438599,
+   "HELDOUT_mixed": 0.5541171431541443,
+   "HELDOUT_roleshare": 0.5399887561798096,
+   "artifact": "CoDExSmall_schematrain_fold2_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 3,
+   "seed": 0,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.44837814569473267,
+   "T2_reified_seen": 0.31546661257743835,
+   "HELDOUT_mixed": 0.33017390966415405,
+   "HELDOUT_roleshare": 0.32806041836738586,
+   "artifact": "CoDExSmall_schematrain_fold3_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 3,
+   "seed": 0,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.4426085948944092,
+   "T2_reified_seen": 0.345516562461853,
+   "HELDOUT_mixed": 0.3534716069698334,
+   "HELDOUT_roleshare": 0.34490782022476196,
+   "artifact": "CoDExSmall_schematrain_fold3_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 3,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.45065930485725403,
+   "T2_reified_seen": 0.3475041091442108,
+   "HELDOUT_mixed": 0.3606099486351013,
+   "HELDOUT_roleshare": 0.3416138291358948,
+   "artifact": "CoDExSmall_schematrain_fold3_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 3,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.4639380872249603,
+   "T2_reified_seen": 0.35130754113197327,
+   "HELDOUT_mixed": 0.3729623556137085,
+   "HELDOUT_roleshare": 0.355925053358078,
+   "artifact": "CoDExSmall_schematrain_fold3_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 4,
+   "seed": 0,
+   "steps": 1200,
+   "config": "zeroshot",
+   "original": 0.39751747250556946,
+   "T2_reified_seen": 0.30428504943847656,
+   "HELDOUT_mixed": 0.33405813574790955,
+   "HELDOUT_roleshare": 0.3111977279186249,
+   "artifact": "CoDExSmall_schematrain_fold4_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 4,
+   "seed": 0,
+   "steps": 1200,
+   "config": "aug",
+   "original": 0.40895992517471313,
+   "T2_reified_seen": 0.3525237441062927,
+   "HELDOUT_mixed": 0.3666149377822876,
+   "HELDOUT_roleshare": 0.333529531955719,
+   "artifact": "CoDExSmall_schematrain_fold4_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 4,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc",
+   "original": 0.4080115854740143,
+   "T2_reified_seen": 0.35414981842041016,
+   "HELDOUT_mixed": 0.36949780583381653,
+   "HELDOUT_roleshare": 0.34084001183509827,
+   "artifact": "CoDExSmall_schematrain_fold4_seed0.json"
+  },
+  {
+   "dataset": "CoDExSmall",
+   "fold": 4,
+   "seed": 0,
+   "steps": 1200,
+   "config": "pc_neg",
+   "original": 0.41286489367485046,
+   "T2_reified_seen": 0.35389643907546997,
+   "HELDOUT_mixed": 0.36770129203796387,
+   "HELDOUT_roleshare": 0.3359418213367462,
+   "artifact": "CoDExSmall_schematrain_fold4_seed0.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 0,
+   "steps": 800,
+   "config": "zeroshot",
+   "original": 0.5161065459251404,
+   "T2_reified_seen": 0.2253657877445221,
+   "HELDOUT_mixed": 0.29319658875465393,
+   "HELDOUT_roleshare": 0.2505702078342438,
+   "artifact": "DBpedia100k_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 0,
+   "steps": 800,
+   "config": "aug",
+   "original": 0.5212552547454834,
+   "T2_reified_seen": 0.3710351288318634,
+   "HELDOUT_mixed": 0.3815816044807434,
+   "HELDOUT_roleshare": 0.35846224427223206,
+   "artifact": "DBpedia100k_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 0,
+   "steps": 800,
+   "config": "pc",
+   "original": 0.5101576447486877,
+   "T2_reified_seen": 0.36300015449523926,
+   "HELDOUT_mixed": 0.3799780309200287,
+   "HELDOUT_roleshare": 0.35438236594200134,
+   "artifact": "DBpedia100k_schematrain_fold1_seed0.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 1,
+   "steps": 800,
+   "config": "zeroshot",
+   "original": 0.5068314671516418,
+   "T2_reified_seen": 0.19805990159511566,
+   "HELDOUT_mixed": 0.22804825007915497,
+   "HELDOUT_roleshare": 0.21867753565311432,
+   "artifact": "DBpedia100k_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 1,
+   "steps": 800,
+   "config": "aug",
+   "original": 0.48174262046813965,
+   "T2_reified_seen": 0.3400968611240387,
+   "HELDOUT_mixed": 0.3391345739364624,
+   "HELDOUT_roleshare": 0.33369579911231995,
+   "artifact": "DBpedia100k_schematrain_fold1_seed1.json"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "fold": 1,
+   "seed": 1,
+   "steps": 800,
+   "config": "pc",
+   "original": 0.483876496553421,
+   "T2_reified_seen": 0.35777023434638977,
+   "HELDOUT_mixed": 0.34591004252433777,
+   "HELDOUT_roleshare": 0.3435269296169281,
+   "artifact": "DBpedia100k_schematrain_fold1_seed1.json"
+  }
+ ],
+ "scr": [
+  {
+   "dataset": "CoDExSmall",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 3656,
+     "original": 0.4716311991214752,
+     "reified": 0.3554552495479584,
+     "deleted": 0.35268521308898926,
+     "rewrite_loss": 0.11617594957351685,
+     "deletion_loss": 0.11894598603248596,
+     "deletion_loss_ci": [
+      0.1093703880906105,
+      0.12885059416294098
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 0.9767118122152304,
+     "artifact": "CoDExSmall_kfold5_ultra_3g_n1200_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 3656,
+     "original": 0.4716311991214752,
+     "reified": 0.3554552495479584,
+     "deleted": 0.3526882529258728,
+     "rewrite_loss": 0.11617594957351685,
+     "deletion_loss": 0.11894294619560242,
+     "deletion_loss_ci": [
+      0.10917453467845917,
+      0.12904953956604004
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 0.976736774137617,
+     "artifact": "CoDExSmall_kfold5_ultra_3g_n1200_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": true,
+   "mean_of_ratios": 0.9767242931764237,
+   "ratio_of_pooled_losses": 0.9767242930169371,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  },
+  {
+   "dataset": "DBpedia100k",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 10000,
+     "original": 0.39857468008995056,
+     "reified": 0.182074636220932,
+     "deleted": 0.23417693376541138,
+     "rewrite_loss": 0.21650004386901855,
+     "deletion_loss": 0.16439774632453918,
+     "deletion_loss_ci": [
+      0.1567956805229187,
+      0.17208945751190186
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 1.3169282956082848,
+     "artifact": "DBpedia100k_kfold5_ultra_3g_n1000_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 10000,
+     "original": 0.39433643221855164,
+     "reified": 0.17876188457012177,
+     "deleted": 0.22365404665470123,
+     "rewrite_loss": 0.21557454764842987,
+     "deletion_loss": 0.1706823855638504,
+     "deletion_loss_ci": [
+      0.16314761340618134,
+      0.17818281054496765
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 1.2630157876940722,
+     "artifact": "DBpedia100k_kfold5_ultra_3g_n1000_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": false,
+   "mean_of_ratios": 1.2899720416511786,
+   "ratio_of_pooled_losses": 1.2894664601044334,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  },
+  {
+   "dataset": "WN18RR",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 4018,
+     "original": 0.3744593858718872,
+     "reified": 0.24073487520217896,
+     "deleted": 0.2117442488670349,
+     "rewrite_loss": 0.13372451066970825,
+     "deletion_loss": 0.1627151370048523,
+     "deletion_loss_ci": [
+      0.1500273197889328,
+      0.1755637228488922
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 0.8218320257796328,
+     "artifact": "WN18RR_kfold5_ultra_3g_n600_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 4018,
+     "original": 0.37564897537231445,
+     "reified": 0.23917144536972046,
+     "deleted": 0.2088155746459961,
+     "rewrite_loss": 0.136477530002594,
+     "deletion_loss": 0.16683340072631836,
+     "deletion_loss_ci": [
+      0.1543092578649521,
+      0.17957666516304016
+     ],
+     "deletion_precondition_met": true,
+     "ratio": 0.8180468024294391,
+     "artifact": "WN18RR_kfold5_ultra_3g_n600_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": false,
+   "mean_of_ratios": 0.819939414104536,
+   "ratio_of_pooled_losses": 0.8199157627357451,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  },
+  {
+   "dataset": "Hetionet",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 5000,
+     "original": 0.24075749516487122,
+     "reified": 0.15317143499851227,
+     "deleted": 0.2665442228317261,
+     "rewrite_loss": 0.08758606016635895,
+     "deletion_loss": -0.02578672766685486,
+     "deletion_loss_ci": [
+      -0.03411329537630081,
+      -0.017550749704241753
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "Hetionet_kfold5_ultra_3g_n500_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 5000,
+     "original": 0.24659453332424164,
+     "reified": 0.15578491985797882,
+     "deleted": 0.2605528235435486,
+     "rewrite_loss": 0.09080961346626282,
+     "deletion_loss": -0.013958290219306946,
+     "deletion_loss_ci": [
+      -0.02255268394947052,
+      -0.005163668189197779
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "Hetionet_kfold5_ultra_3g_n500_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": false,
+   "mean_of_ratios": null,
+   "ratio_of_pooled_losses": null,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  },
+  {
+   "dataset": "AristoV4",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 6000,
+     "original": 0.1846916526556015,
+     "reified": 0.1513814628124237,
+     "deleted": 0.19324269890785217,
+     "rewrite_loss": 0.033310189843177795,
+     "deletion_loss": -0.008551046252250671,
+     "deletion_loss_ci": [
+      -0.014706823974847794,
+      -0.0023863930255174637
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "AristoV4_kfold5_ultra_3g_n600_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 6000,
+     "original": 0.1815101057291031,
+     "reified": 0.1501418501138687,
+     "deleted": 0.19226902723312378,
+     "rewrite_loss": 0.031368255615234375,
+     "deletion_loss": -0.010758921504020691,
+     "deletion_loss_ci": [
+      -0.016905732452869415,
+      -0.004549612291157246
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "AristoV4_kfold5_ultra_3g_n600_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": false,
+   "mean_of_ratios": null,
+   "ratio_of_pooled_losses": null,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  },
+  {
+   "dataset": "ConceptNet100k",
+   "per_seed": [
+    {
+     "seed": 0,
+     "n_queries": 2400,
+     "original": 0.06137328967452049,
+     "reified": 0.15393735468387604,
+     "deleted": 0.09185758233070374,
+     "rewrite_loss": -0.09256406500935555,
+     "deletion_loss": -0.030484292656183243,
+     "deletion_loss_ci": [
+      -0.03947978466749191,
+      -0.021657949313521385
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "ConceptNet100k_kfold5_ultra_3g_n1200_seed0.json"
+    },
+    {
+     "seed": 1,
+     "n_queries": 2400,
+     "original": 0.06137328967452049,
+     "reified": 0.15393735468387604,
+     "deleted": 0.09185342490673065,
+     "rewrite_loss": -0.09256406500935555,
+     "deletion_loss": -0.03048013523221016,
+     "deletion_loss_ci": [
+      -0.0396767295897007,
+      -0.021292096003890038
+     ],
+     "deletion_precondition_met": false,
+     "ratio": null,
+     "artifact": "ConceptNet100k_kfold5_ultra_3g_n1200_seed1.json"
+    }
+   ],
+   "seeds_are_identical_full_split_runs": true,
+   "mean_of_ratios": null,
+   "ratio_of_pooled_losses": null,
+   "interval": "not computable from archived summaries (per-query ranks were not saved); recomputed with a triple-clustered bootstrap from the revision runs (see e7_scr_ci)"
+  }
+ ],
+ "complex_scr": {
+  "per_run": [
+   {
+    "artifact": "FB15k237LogicalQuery_schema_fold0of2_seed0.json",
+    "n_queries": 5600,
+    "original": 0.14278118312358856,
+    "reified": 0.11779818683862686,
+    "deleted": 0.1331482082605362,
+    "rewrite_loss": 0.0249829962849617,
+    "deletion_loss": 0.009632974863052368,
+    "ratio": 2.593487125227006
+   },
+   {
+    "artifact": "FB15k237LogicalQuery_schema_fold0of2_seed1.json",
+    "n_queries": 5596,
+    "original": 0.18305857479572296,
+    "reified": 0.15400326251983643,
+    "deleted": 0.17763148248195648,
+    "rewrite_loss": 0.029055312275886536,
+    "deletion_loss": 0.0054270923137664795,
+    "ratio": 5.353753095775468
+   },
+   {
+    "artifact": "FB15k237LogicalQuery_schema_fold1of2_seed0.json",
+    "n_queries": 5388,
+    "original": 0.2199062705039978,
+    "reified": 0.18792954087257385,
+    "deleted": 0.20953890681266785,
+    "rewrite_loss": 0.03197672963142395,
+    "deletion_loss": 0.010367363691329956,
+    "ratio": 3.084364606420196
+   },
+   {
+    "artifact": "FB15k237LogicalQuery_schema_fold1of2_seed1.json",
+    "n_queries": 5600,
+    "original": 0.1436016857624054,
+    "reified": 0.11413179337978363,
+    "deleted": 0.13916614651679993,
+    "rewrite_loss": 0.029469892382621765,
+    "deletion_loss": 0.004435539245605469,
+    "ratio": 6.644038244463556
+   }
+  ],
+  "mean_of_ratios": 4.418910767971557,
+  "ratio_of_pooled_losses": 3.8773924231423855,
+  "min_deletion_loss": 0.004435539245605469
+ },
+ "preliminary": {
+  "reification_only_normalizer_FB_seed0": {
+   "expanded": 0.3036332130432129,
+   "expanded+reification-only normalizer": 0.3036332130432129,
+   "n": 6000,
+   "artifact": "FB15k237_freebase_cvt_canon_purity0.9_motifs-reification_kfold5_seed0.json"
+  },
+  "reification_only_normalizer_FB_seed1": {
+   "expanded": 0.29873064160346985,
+   "expanded+reification-only normalizer": 0.29873064160346985,
+   "n": 6000,
+   "artifact": "FB15k237_freebase_cvt_canon_purity0.9_motifs-reification_kfold5_seed1.json"
+  },
+  "older_run_without_purity_FB_seed0": {
+   "REAL_cvt_expanded": 0.3036332130432129,
+   "REAL_cvt+canon": 0.3654438555240631,
+   "REAL_cvt+canon@50": 0.3320011794567108,
+   "artifact": "FB15k237_freebase_cvt_canon_kfold5_seed0.json"
+  },
+  "flock_codexsmall_full_split": {
+   "artifact": "logs/flock_codexsmall.log",
+   "lines": [
+    "'mrr',",
+    "'hits@10',",
+    "'mrr-tail',",
+    "'hits@10-tail'],",
+    "12:51:00   mrr: 0.439229",
+    "12:51:00   hits@10: 0.644694",
+    "12:51:00   mrr-tail: 0.6182",
+    "12:51:00   hits@10-tail: 0.866521"
+   ]
+  }
+ }
+}

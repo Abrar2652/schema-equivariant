@@ -1,0 +1,146 @@
+{
+  "CoDExSmall": {
+    "num_nodes": 2034,
+    "num_triples": 32888,
+    "signature_candidates": 0,
+    "would_collapse_nodes": 0,
+    "would_collapse_frac_nodes": 0.0,
+    "would_destroy_edges": 0,
+    "would_destroy_frac_edges": 0.0,
+    "distinct_accepted_pairs": 0,
+    "would_collapse_nodes_both_motifs": 0,
+    "would_collapse_frac_nodes_both_motifs": 0.0,
+    "would_destroy_frac_edges_both_motifs": 0.0,
+    "path_motif_only_nodes": 0,
+    "canon_on_untouched": {
+      "collapsed_nodes": 0,
+      "recovered_edges": 0
+    }
+  },
+  "ConceptNet100k": {
+    "num_nodes": 78334,
+    "num_triples": 100000,
+    "signature_candidates": 944,
+    "would_collapse_nodes": 902,
+    "would_collapse_frac_nodes": 0.011514795618760692,
+    "would_destroy_edges": 1804,
+    "would_destroy_frac_edges": 0.01804,
+    "distinct_accepted_pairs": 83,
+    "would_collapse_nodes_both_motifs": 1942,
+    "would_collapse_frac_nodes_both_motifs": 0.02479127837209896,
+    "would_destroy_frac_edges_both_motifs": 0.03884,
+    "path_motif_only_nodes": 1040,
+    "canon_on_untouched": {
+      "collapsed_nodes": 1942,
+      "recovered_edges": 1942
+    }
+  },
+  "DBpedia100k": {
+    "num_nodes": 99604,
+    "num_triples": 597572,
+    "signature_candidates": 3491,
+    "would_collapse_nodes": 3288,
+    "would_collapse_frac_nodes": 0.033010722460945344,
+    "would_destroy_edges": 6576,
+    "would_destroy_frac_edges": 0.011004531671497326,
+    "distinct_accepted_pairs": 208,
+    "would_collapse_nodes_both_motifs": 4714,
+    "would_collapse_frac_nodes_both_motifs": 0.04732741656961568,
+    "would_destroy_frac_edges_both_motifs": 0.015777178314914354,
+    "path_motif_only_nodes": 1426,
+    "canon_on_untouched": {
+      "collapsed_nodes": 4714,
+      "recovered_edges": 4714
+    }
+  },
+  "AristoV4": {
+    "num_nodes": 44949,
+    "num_triples": 242567,
+    "signature_candidates": 994,
+    "would_collapse_nodes": 401,
+    "would_collapse_frac_nodes": 0.008921221829184187,
+    "would_destroy_edges": 802,
+    "would_destroy_frac_edges": 0.003306303000820392,
+    "distinct_accepted_pairs": 99,
+    "would_collapse_nodes_both_motifs": 853,
+    "would_collapse_frac_nodes_both_motifs": 0.018977062893501526,
+    "would_destroy_frac_edges_both_motifs": 0.007033108378303727,
+    "path_motif_only_nodes": 452,
+    "canon_on_untouched": {
+      "collapsed_nodes": 853,
+      "recovered_edges": 853
+    }
+  },
+  "Hetionet": {
+    "num_nodes": 45158,
+    "num_triples": 2025177,
+    "signature_candidates": 7,
+    "would_collapse_nodes": 3,
+    "would_collapse_frac_nodes": 6.64334115771292e-05,
+    "would_destroy_edges": 6,
+    "would_destroy_frac_edges": 2.9627040006873475e-06,
+    "distinct_accepted_pairs": 1,
+    "would_collapse_nodes_both_motifs": 16,
+    "would_collapse_frac_nodes_both_motifs": 0.0003543115284113557,
+    "would_destroy_frac_edges_both_motifs": 1.580108800366585e-05,
+    "path_motif_only_nodes": 13,
+    "canon_on_untouched": {
+      "collapsed_nodes": 16,
+      "recovered_edges": 16
+    }
+  },
+  "YAGO310": {
+    "num_nodes": 123182,
+    "num_triples": 1079040,
+    "signature_candidates": 1398,
+    "would_collapse_nodes": 1383,
+    "would_collapse_frac_nodes": 0.011227289701417415,
+    "would_destroy_edges": 2766,
+    "would_destroy_frac_edges": 0.0025633896797153024,
+    "distinct_accepted_pairs": 29,
+    "would_collapse_nodes_both_motifs": 2656,
+    "would_collapse_frac_nodes_both_motifs": 0.021561591791008427,
+    "would_destroy_frac_edges_both_motifs": 0.004922894424673784,
+    "path_motif_only_nodes": 1273,
+    "canon_on_untouched": {
+      "collapsed_nodes": 2656,
+      "recovered_edges": 2656
+    }
+  },
+  "WN18RR": {
+    "num_nodes": 40943,
+    "num_triples": 86835,
+    "signature_candidates": 1645,
+    "would_collapse_nodes": 1641,
+    "would_collapse_frac_nodes": 0.040080111374349706,
+    "would_destroy_edges": 3282,
+    "would_destroy_frac_edges": 0.03779581965797202,
+    "distinct_accepted_pairs": 12,
+    "would_collapse_nodes_both_motifs": 9651,
+    "would_collapse_frac_nodes_both_motifs": 0.23571794934421025,
+    "would_destroy_frac_edges_both_motifs": 0.2222836413888409,
+    "path_motif_only_nodes": 8010,
+    "canon_on_untouched": {
+      "collapsed_nodes": 9651,
+      "recovered_edges": 9651
+    }
+  },
+  "FB15k237": {
+    "num_nodes": 14541,
+    "num_triples": 272115,
+    "signature_candidates": 58,
+    "would_collapse_nodes": 36,
+    "would_collapse_frac_nodes": 0.0024757582009490406,
+    "would_destroy_edges": 72,
+    "would_destroy_frac_edges": 0.0002645940135604432,
+    "distinct_accepted_pairs": 11,
+    "would_collapse_nodes_both_motifs": 88,
+    "would_collapse_frac_nodes_both_motifs": 0.006051853380097655,
+    "would_destroy_frac_edges_both_motifs": 0.0006467853664810834,
+    "path_motif_only_nodes": 52,
+    "canon_on_untouched": {
+      "collapsed_nodes": 88,
+      "recovered_edges": 88
+    }
+  }
+}

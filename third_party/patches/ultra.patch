@@ -1,0 +1,73 @@
+diff --git a/ultra/layers.py b/ultra/layers.py
+index 2de7677..6d5e655 100644
+--- a/ultra/layers.py
++++ b/ultra/layers.py
+@@ -87,7 +87,68 @@ class GeneralizedRelationalConv(MessagePassing):
+                                 edge_type=edge_type, size=size, edge_weight=edge_weight)
+         return output
+ 
++    # ---- SE-PATCH -------------------------------------------------------
++    # Three interchangeable routes for the same computation, chosen by
++    # SE_RSPMM_MODE (legacy SE_DISABLE_RSPMM=1 means "pyg"):
++    #   kernel  : the fused rspmm CUDA extension. Fastest, O(|V|d) memory, but
++    #             raises "illegal memory access" on sm_75 beyond ~CoDExSmall scale
++    #             (reproduced with ULTRA's own script/run.py, so not our adapter).
++    #   pyg     : PyG's message/aggregate. Correct ONLY with edge_index flipped --
++    #             rspmm aggregates into edge_index[0] from edge_index[1] while PyG's
++    #             default flow is the transpose and __init__ never sets flow. As
++    #             shipped this path silently returns ~4x lower MRR. O(|E| d) memory,
++    #             which OOMs on large graphs.
++    #   chunked : exact reimplementation of the fused op in edge chunks. Matches the
++    #             other two bit-for-bit, keeps the kernel's O(|V| d) memory profile,
++    #             and does not crash. Use this for anything beyond toy graphs.
++    def _se_mode(self):
++        import os as _os
++        m = _os.environ.get("SE_RSPMM_MODE")
++        if m:
++            return m
++        return "pyg" if _os.environ.get("SE_DISABLE_RSPMM", "0") == "1" else "kernel"
++
++    def _se_chunked_spmm(self, edge_index, edge_type, edge_weight, relation, input, mul):
++        """out[edge_index[0]] += edge_weight * mul(relation[edge_type], input[edge_index[1]])
++
++        The chunk is sized in **elements**, not edges. Sizing it in edges is a trap:
++        the working set is chunk x (batch * hidden), so 2e6 edges at batch 8 is a
++        4 GB intermediate holding 1.0e9 elements. That OOMs on large graphs and, on
++        sm_75, silently corrupts the index kernels -- DBpedia100k reified produced
++        non-finite scores that way, which `score_view`'s guard now catches. With a
++        33M-element budget the same graph is finite and bounded (absmax ~12).
++        """
++        import os as _os
++        width = max(int(input.shape[1]), 1)
++        budget = int(_os.environ.get("SE_RSPMM_ELEMS", str(1 << 25)))
++        chunk = int(_os.environ.get("SE_RSPMM_CHUNK", "0")) or max(budget // width, 1)
++        out = torch.zeros_like(input)
++        num_edges = edge_index.shape[1]
++        for start in range(0, num_edges, chunk):
++            sl = slice(start, min(start + chunk, num_edges))
++            rel = relation.index_select(0, edge_type[sl])
++            src = input.index_select(0, edge_index[1, sl])
++            msg = rel * src if mul == "mul" else rel + src
++            msg = msg * edge_weight[sl].unsqueeze(-1)
++            out.index_add_(0, edge_index[0, sl], msg)
++        return out
++
+     def propagate(self, edge_index, size=None, **kwargs):
++        mode = self._se_mode()
++        if mode == "pyg":
++            return super(GeneralizedRelationalConv, self).propagate(edge_index.flip(0), size, **kwargs)
++        if mode == "chunked" and not kwargs["edge_weight"].requires_grad \
++                and self.message_func in self.message2mul and self.aggregate_func == "sum":
++            input, relation = kwargs["input"], kwargs["relation"]
++            batch_size, num_node = input.shape[:2]
++            flat_in = input.transpose(0, 1).flatten(1)
++            flat_rel = relation.transpose(0, 1).flatten(1)
++            flat_bnd = kwargs["boundary"].transpose(0, 1).flatten(1)
++            update = self._se_chunked_spmm(edge_index, kwargs["edge_type"],
++                                           kwargs["edge_weight"], flat_rel, flat_in,
++                                           self.message2mul[self.message_func])
++            update = (update + flat_bnd).view(num_node, batch_size, -1).transpose(0, 1)
++            return self.update(update, input=input)
+         if kwargs["edge_weight"].requires_grad or self.message_func == "rotate":
+             # the rspmm cuda kernel only works for TransE and DistMult message functions
+             # otherwise we invoke separate message & aggregate functions

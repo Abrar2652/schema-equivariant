@@ -1,0 +1,98 @@
+{
+  "CoDExSmall": {
+    "num_nodes": 2034,
+    "num_triples": 32888,
+    "reify_seconds": 0.21520198276266456,
+    "reify_node_inflation": 12.155850540806293,
+    "reify_edge_inflation": 1.6899477012892241,
+    "mixed_seconds": 0.5407279171049595,
+    "depth2_seconds": 1.316591827198863,
+    "depth2_node_inflation": 34.46755162241888,
+    "canon_seconds_on_reified": 0.8774562352336943,
+    "shortcut_seconds_on_reified": 0.7582733710296452
+  },
+  "ConceptNet100k": {
+    "num_nodes": 78334,
+    "num_triples": 100000,
+    "reify_seconds": 1.6266955439932644,
+    "reify_node_inflation": 2.0930119743661755,
+    "reify_edge_inflation": 1.8562,
+    "mixed_seconds": 5.286281248088926,
+    "depth2_seconds": 5.613482003100216,
+    "depth2_node_inflation": 4.279035923098527,
+    "canon_seconds_on_reified": 0.915414510294795,
+    "shortcut_seconds_on_reified": 0.5040868520736694
+  },
+  "WN18RR": {
+    "num_nodes": 40943,
+    "num_triples": 86835,
+    "reify_seconds": 0.42495138198137283,
+    "reify_node_inflation": 2.271010917617175,
+    "reify_edge_inflation": 1.5992860021880577,
+    "mixed_seconds": 0.9233172661624849,
+    "depth2_seconds": 6.525245677214116,
+    "depth2_node_inflation": 4.813032752851525,
+    "canon_seconds_on_reified": 1.4884325778111815,
+    "shortcut_seconds_on_reified": 0.7804616931825876
+  },
+  "AristoV4": {
+    "num_nodes": 44949,
+    "num_triples": 242567,
+    "reify_seconds": 1.8890600600279868,
+    "reify_node_inflation": 5.241273443235667,
+    "reify_edge_inflation": 1.7859313097000005,
+    "mixed_seconds": 4.1179954330436885,
+    "depth2_seconds": 16.26390709215775,
+    "depth2_node_inflation": 13.723820329707001,
+    "canon_seconds_on_reified": 1.8906173412688076,
+    "shortcut_seconds_on_reified": 1.105894981417805
+  },
+  "DBpedia100k": {
+    "num_nodes": 99604,
+    "num_triples": 597572,
+    "reify_seconds": 7.5143506159074605,
+    "reify_node_inflation": 5.798632585036746,
+    "reify_edge_inflation": 1.7998416927165262,
+    "mixed_seconds": 18.315810165833682,
+    "depth2_seconds": 40.848020494915545,
+    "depth2_node_inflation": 15.395897755110237,
+    "canon_seconds_on_reified": 4.5308669419027865,
+    "shortcut_seconds_on_reified": 2.754328003153205
+  },
+  "FB15k237": {
+    "num_nodes": 14541,
+    "num_triples": 272115,
+    "reify_seconds": 2.1378572857938707,
+    "reify_node_inflation": 15.427205831785985,
+    "reify_edge_inflation": 1.7709461073443213,
+    "mixed_seconds": 11.242410373874009,
+    "depth2_seconds": 16.98819507099688,
+    "depth2_node_inflation": 44.281617495357956,
+    "canon_seconds_on_reified": 2.468552361242473,
+    "shortcut_seconds_on_reified": 1.362203567288816
+  },
+  "YAGO310": {
+    "num_nodes": 123182,
+    "num_triples": 1079040,
+    "reify_seconds": 10.010640366002917,
+    "reify_node_inflation": 6.725325128671397,
+    "reify_edge_inflation": 1.653596715599051,
+    "mixed_seconds": 34.06687971204519,
+    "depth2_seconds": 66.2763516549021,
+    "depth2_node_inflation": 18.17597538601419,
+    "canon_seconds_on_reified": 6.929805454798043,
+    "shortcut_seconds_on_reified": 7.462021870072931
+  },
+  "Hetionet": {
+    "num_nodes": 45158,
+    "num_triples": 2025177,
+    "reify_seconds": 22.79662226885557,
+    "reify_node_inflation": 34.69513707427255,
+    "reify_edge_inflation": 1.7513442034943119,
+    "mixed_seconds": 74.52658888325095,
+    "depth2_seconds": 138.96364890504628,
+    "depth2_node_inflation": 102.08541122281767,
+    "canon_seconds_on_reified": 17.055085761938244,
+    "shortcut_seconds_on_reified": 12.460060615092516
+  }
+}

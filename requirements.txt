@@ -1,0 +1,11 @@
+# Tested with Python 3.12, CUDA 12.1.
+torch==2.4.0
+torch-geometric==2.6.1
+torch-scatter>=2.1.2
+numpy
+matplotlib
+easydict
+pyyaml
+ninja
+pybind11
+pytest

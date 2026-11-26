@@ -1,0 +1,16 @@
+% generated from the pooled WD50K predictions and the per-fold audit ranges
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+view & MRR & $\Delta$MRR (95\% CI) & $\evc$ (95\% CI) & statements collapsed & entities collapsed\\
+\midrule
+direct edges (reference) & 0.290 & -- & -- & -- & --\\
+background statements deleted & 0.228 & $-0.063$ [$-0.073$, $-0.053$] & 0.428 [0.412, 0.443] & -- & --\\
+statement nodes with qualifiers & 0.190 & $-0.100$ [$-0.111$, $-0.091$] & 0.379 [0.366, 0.393] & -- & --\\
+\quad normalized, default rule & 0.255 & $-0.036$ [$-0.043$, $-0.028$] & 0.605 [0.591, 0.621] & 71.1--81.3\% & 17--39\\
+\quad normalized, position-indexed (new) & 0.255 & $-0.036$ [$-0.043$, $-0.028$] & 0.605 [0.590, 0.620] & 71.1--81.3\% & 0\\
+statement nodes, qualifiers removed & 0.180 & $-0.110$ [$-0.120$, $-0.101$] & 0.372 [0.358, 0.386] & -- & --\\
+\quad normalized, default rule & 0.289 & $-0.001$ [$-0.002$, $-0.000$] & 0.981 [0.977, 0.985] & 99.95--99.99\% & 33--61\\
+\quad normalized, default rule, $s=1$ & 0.290 & $-0.000$ [$-0.000$, $-0.000$] & 0.999 [0.999, 1.000] & 100\% & 77--119\\
+direct edges, normalized (safety) & 0.290 & $-0.000$ [$-0.000$, $+0.000$] & 0.999 [0.999, 1.000] & -- & --\\
+\bottomrule
+\end{tabular}

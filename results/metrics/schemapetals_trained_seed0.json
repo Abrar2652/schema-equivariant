@@ -1,0 +1,14 @@
+{
+  "ultra": {
+    "petals_solve": 0.4363636374473572,
+    "schemapetals_solve": 0.30909091234207153,
+    "decision_flip_rate": 0.5090909004211426,
+    "n": 110
+  },
+  "flock": {
+    "petals_solve": 1.0,
+    "schemapetals_solve": 0.9818181991577148,
+    "decision_flip_rate": 0.0181818176060915,
+    "n": 110
+  }
+}

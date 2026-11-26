@@ -1,0 +1,388 @@
+{
+ "native": {
+  "folds": 5,
+  "view_nodes": [
+   179313,
+   181715
+  ],
+  "view_triples": [
+   321184,
+   329789
+  ],
+  "view_relations": [
+   873,
+   999
+  ],
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "qualifier_edges": [
+   20250,
+   30626
+  ]
+ },
+ "native+norm[A:s2:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   94003,
+   107480
+  ],
+  "collapsed_qualified_statements": [
+   0,
+   0
+  ],
+  "genuine_entities_collapsed": [
+   17,
+   39
+  ],
+  "recognition_coverage": [
+   0.7112925437733622,
+   0.8128076955071729
+  ],
+  "coverage_of_unqualified": [
+   0.8446594962755299,
+   0.9167988808707371
+  ],
+  "residual_statement_nodes": [
+   24807,
+   38190
+  ],
+  "direct_edges_missing_after_norm": [
+   24753,
+   38155
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   223,
+   284
+  ]
+ },
+ "native+norm[A:s1:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   94012,
+   107537
+  ],
+  "collapsed_qualified_statements": [
+   0,
+   0
+  ],
+  "genuine_entities_collapsed": [
+   45,
+   75
+  ],
+  "recognition_coverage": [
+   0.7113606440775435,
+   0.8132387528075442
+  ],
+  "coverage_of_unqualified": [
+   0.8447403653485008,
+   0.9172850879437706
+  ],
+  "residual_statement_nodes": [
+   24827,
+   38233
+  ],
+  "direct_edges_missing_after_norm": [
+   24696,
+   38146
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   259,
+   380
+  ]
+ },
+ "native+norm[C:s2:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   94003,
+   107480
+  ],
+  "collapsed_qualified_statements": [
+   0,
+   0
+  ],
+  "genuine_entities_collapsed": [
+   0,
+   0
+  ],
+  "recognition_coverage": [
+   0.7112925437733622,
+   0.8128076955071729
+  ],
+  "coverage_of_unqualified": [
+   0.8446594962755299,
+   0.9167988808707371
+  ],
+  "residual_statement_nodes": [
+   24753,
+   38155
+  ],
+  "direct_edges_missing_after_norm": [
+   24753,
+   38155
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   218,
+   275
+  ]
+ },
+ "native_noq+norm[A:s2:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   111282,
+   119143
+  ],
+  "collapsed_qualified_statements": [
+   14993,
+   20929
+  ],
+  "genuine_entities_collapsed": [
+   33,
+   61
+  ],
+  "recognition_coverage": [
+   0.999523568246958,
+   0.9999091995944248
+  ],
+  "coverage_of_unqualified": [
+   0.9995093753902696,
+   0.9999191309270291
+  ],
+  "residual_statement_nodes": [
+   94,
+   184
+  ],
+  "direct_edges_missing_after_norm": [
+   12,
+   63
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   284,
+   358
+  ]
+ },
+ "native_noq+norm[A:s1:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   111291,
+   119199
+  ],
+  "collapsed_qualified_statements": [
+   14999,
+   20936
+  ],
+  "genuine_entities_collapsed": [
+   77,
+   119
+  ],
+  "recognition_coverage": [
+   1.0,
+   1.0
+  ],
+  "coverage_of_unqualified": [
+   1.0,
+   1.0
+  ],
+  "residual_statement_nodes": [
+   154,
+   237
+  ],
+  "direct_edges_missing_after_norm": [
+   0,
+   0
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   332,
+   480
+  ]
+ },
+ "native_noq+norm[C:s1:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   132158,
+   134560
+  ],
+  "statement_nodes_with_qualifiers": [
+   14999,
+   20936
+  ],
+  "collapsed_plain_statements": [
+   111291,
+   119199
+  ],
+  "collapsed_qualified_statements": [
+   14999,
+   20936
+  ],
+  "genuine_entities_collapsed": [
+   0,
+   0
+  ],
+  "recognition_coverage": [
+   1.0,
+   1.0
+  ],
+  "coverage_of_unqualified": [
+   1.0,
+   1.0
+  ],
+  "residual_statement_nodes": [
+   0,
+   0
+  ],
+  "direct_edges_missing_after_norm": [
+   0,
+   0
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   284,
+   402
+  ]
+ },
+ "direct": {
+  "folds": 5,
+  "view_nodes": [
+   47155,
+   47155
+  ],
+  "view_triples": [
+   166435,
+   166435
+  ],
+  "view_relations": [
+   473,
+   473
+  ]
+ },
+ "direct+norm[A:s1:tau0.9:single]": {
+  "folds": 5,
+  "statement_nodes": [
+   0,
+   0
+  ],
+  "statement_nodes_with_qualifiers": [
+   0,
+   0
+  ],
+  "collapsed_plain_statements": [
+   0,
+   0
+  ],
+  "collapsed_qualified_statements": [
+   0,
+   0
+  ],
+  "genuine_entities_collapsed": [
+   0,
+   0
+  ],
+  "recognition_coverage": [
+   0.0,
+   0.0
+  ],
+  "coverage_of_unqualified": [
+   0.0,
+   0.0
+  ],
+  "residual_statement_nodes": [
+   0,
+   0
+  ],
+  "direct_edges_missing_after_norm": [
+   0,
+   0
+  ],
+  "entity_edges_not_in_direct": [
+   0,
+   0
+  ],
+  "keys_accepted": [
+   0,
+   0
+  ]
+ },
+ "deleted": {
+  "folds": 5,
+  "view_nodes": [
+   47155,
+   47155
+  ],
+  "view_triples": [
+   31875,
+   34277
+  ],
+  "view_relations": [
+   71,
+   189
+  ]
+ }
+}

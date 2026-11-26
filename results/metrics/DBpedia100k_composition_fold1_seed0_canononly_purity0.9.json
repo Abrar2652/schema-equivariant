@@ -1,0 +1,46 @@
+{
+  "dataset": "DBpedia100k",
+  "fold": 1,
+  "steps": 1200,
+  "records": {
+    "zeroshot": {
+      "original": 0.5307924151420593,
+      "depth1": {
+        "mrr": 0.2241121381521225,
+        "evc": 0.23499999940395355
+      },
+      "depth2": {
+        "mrr": 0.165684312582016,
+        "evc": 0.2016666680574417
+      }
+    },
+    "canon x1 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.5305135846138,
+        "evc": 0.9950000047683716,
+        "nodes_after": 99631,
+        "eval_kept": 300
+      },
+      "depth2": {
+        "mrr": 0.22409392893314362,
+        "evc": 0.23499999940395355,
+        "nodes_after": 578087,
+        "eval_kept": 300
+      }
+    },
+    "canon fixed-pt/purity0.9 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.5305160880088806,
+        "evc": 0.9950000047683716,
+        "nodes_after": 99631,
+        "eval_kept": 300
+      },
+      "depth2": {
+        "mrr": 0.5305184721946716,
+        "evc": 0.9950000047683716,
+        "nodes_after": 99685,
+        "eval_kept": 300
+      }
+    }
+  }
+}

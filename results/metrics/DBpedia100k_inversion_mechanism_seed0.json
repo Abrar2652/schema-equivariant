@@ -1,0 +1,34 @@
+{
+  "dataset": "DBpedia100k",
+  "num_eval_triples": 800,
+  "relation_graph": {
+    "num_edges_original": 179488,
+    "num_edges_inverted": 179488,
+    "sigma_only_exact_match": true,
+    "sigma_only_jaccard": 1.0,
+    "sigma_typeswap_exact_match": false,
+    "sigma_typeswap_jaccard": 0.16732570239334027,
+    "identity_jaccard": 0.16732570239334027
+  },
+  "as_shipped": {
+    "original_mrr": 0.3961094915866852,
+    "inverted_mrr": 0.38266316056251526,
+    "rel_drop_pct": 3.394599551328173,
+    "evc": 0.4762499928474426,
+    "pdd_js": 0.06556042283773422
+  },
+  "consistent_query_relation": {
+    "original_mrr": 0.41608160734176636,
+    "inverted_mrr": 0.4160965085029602,
+    "rel_drop_pct": -0.003581307351951261,
+    "evc": 0.9993749856948853,
+    "pdd_js": 2.5679322557259354e-10
+  },
+  "tied_interactions": {
+    "original_mrr": 0.3307746946811676,
+    "inverted_mrr": 0.3250904977321625,
+    "rel_drop_pct": 1.718449760639671,
+    "evc": 0.19187499582767487,
+    "pdd_js": 0.09201374650001526
+  }
+}

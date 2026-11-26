@@ -1,0 +1,115 @@
+{
+  "dataset": "CoDExSmall",
+  "checkpoint": "ultra_3g.pth",
+  "folds": [
+    {
+      "fold": 0,
+      "n": 200,
+      "kept_relations": 1,
+      "rewritten_relations": 41,
+      "original": {
+        "mrr": 0.3140947222709656,
+        "evc": 1.0
+      },
+      "reified": {
+        "mrr": 0.26992297172546387,
+        "evc": 0.4000000059604645
+      },
+      "reified_spliced": {
+        "mrr": 0.2799620032310486,
+        "evc": 0.45249998569488525
+      },
+      "fraction_of_drop_removed_by_splice": 0.22727266593709983
+    },
+    {
+      "fold": 1,
+      "n": 200,
+      "kept_relations": 6,
+      "rewritten_relations": 36,
+      "original": {
+        "mrr": 0.802863597869873,
+        "evc": 1.0
+      },
+      "reified": {
+        "mrr": 0.5218001008033752,
+        "evc": 0.29750001430511475
+      },
+      "reified_spliced": {
+        "mrr": 0.7645308971405029,
+        "evc": 0.6924999952316284
+      },
+      "fraction_of_drop_removed_by_splice": 0.8636155134713177
+    },
+    {
+      "fold": 2,
+      "n": 200,
+      "kept_relations": 7,
+      "rewritten_relations": 35,
+      "original": {
+        "mrr": 0.562406599521637,
+        "evc": 1.0
+      },
+      "reified": {
+        "mrr": 0.43143990635871887,
+        "evc": 0.39750000834465027
+      },
+      "reified_spliced": {
+        "mrr": 0.44163307547569275,
+        "evc": 0.4424999952316284
+      },
+      "fraction_of_drop_removed_by_splice": 0.07783023966478196
+    },
+    {
+      "fold": 3,
+      "n": 200,
+      "kept_relations": 11,
+      "rewritten_relations": 31,
+      "original": {
+        "mrr": 0.4243760406970978,
+        "evc": 1.0
+      },
+      "reified": {
+        "mrr": 0.3002317547798157,
+        "evc": 0.4124999940395355
+      },
+      "reified_spliced": {
+        "mrr": 0.30275166034698486,
+        "evc": 0.38999998569488525
+      },
+      "fraction_of_drop_removed_by_splice": 0.020298200183359337
+    },
+    {
+      "fold": 4,
+      "n": 200,
+      "kept_relations": 17,
+      "rewritten_relations": 25,
+      "original": {
+        "mrr": 0.39696189761161804,
+        "evc": 1.0
+      },
+      "reified": {
+        "mrr": 0.301268607378006,
+        "evc": 0.36250001192092896
+      },
+      "reified_spliced": {
+        "mrr": 0.30213993787765503,
+        "evc": 0.35249999165534973
+      },
+      "fraction_of_drop_removed_by_splice": 0.00910545031445679
+    }
+  ],
+  "pooled": {
+    "original": {
+      "mrr_mean_over_folds": 0.5001405715942383,
+      "evc": 1.0
+    },
+    "reified": {
+      "mrr_mean_over_folds": 0.36493266820907594,
+      "evc": 0.37400001287460327
+    },
+    "reified_spliced": {
+      "mrr_mean_over_folds": 0.41820351481437684,
+      "evc": 0.4659999907016754
+    }
+  }
+}

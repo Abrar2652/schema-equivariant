@@ -1,0 +1,226 @@
+{
+  "CoDExSmall": {
+    "0": {
+      "depth1": {
+        "num_nodes": 24725,
+        "num_triples": 55579,
+        "candidates": 22691,
+        "keys_with_support": 38,
+        "keys_accepted_support_and_purity": 38,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 22688
+      },
+      "depth2": {
+        "num_nodes": 70107,
+        "num_triples": 100961,
+        "candidates": 45382,
+        "keys_with_support": 76,
+        "keys_accepted_support_and_purity": 76,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 45376
+      }
+    },
+    "1": {
+      "depth1": {
+        "num_nodes": 28805,
+        "num_triples": 59659,
+        "candidates": 26771,
+        "keys_with_support": 33,
+        "keys_accepted_support_and_purity": 33,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 26768
+      },
+      "depth2": {
+        "num_nodes": 82347,
+        "num_triples": 113201,
+        "candidates": 53542,
+        "keys_with_support": 66,
+        "keys_accepted_support_and_purity": 66,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 53536
+      }
+    },
+    "2": {
+      "depth1": {
+        "num_nodes": 29179,
+        "num_triples": 60033,
+        "candidates": 27145,
+        "keys_with_support": 32,
+        "keys_accepted_support_and_purity": 32,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 27142
+      },
+      "depth2": {
+        "num_nodes": 83469,
+        "num_triples": 114323,
+        "candidates": 54290,
+        "keys_with_support": 64,
+        "keys_accepted_support_and_purity": 64,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 54284
+      }
+    },
+    "3": {
+      "depth1": {
+        "num_nodes": 29480,
+        "num_triples": 60334,
+        "candidates": 27446,
+        "keys_with_support": 28,
+        "keys_accepted_support_and_purity": 28,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 27443
+      },
+      "depth2": {
+        "num_nodes": 84372,
+        "num_triples": 115226,
+        "candidates": 54892,
+        "keys_with_support": 56,
+        "keys_accepted_support_and_purity": 56,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 54886
+      }
+    },
+    "4": {
+      "depth1": {
+        "num_nodes": 29533,
+        "num_triples": 60387,
+        "candidates": 27499,
+        "keys_with_support": 25,
+        "keys_accepted_support_and_purity": 25,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 27499
+      },
+      "depth2": {
+        "num_nodes": 84531,
+        "num_triples": 115385,
+        "candidates": 54998,
+        "keys_with_support": 50,
+        "keys_accepted_support_and_purity": 50,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 54998
+      }
+    }
+  },
+  "WN18RR": {
+    "0": {
+      "depth1": {
+        "num_nodes": 92982,
+        "num_triples": 138874,
+        "candidates": 60374,
+        "keys_with_support": 27,
+        "keys_accepted_support_and_purity": 10,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 52039
+      },
+      "depth2": {
+        "num_nodes": 197060,
+        "num_triples": 242952,
+        "candidates": 112413,
+        "keys_with_support": 37,
+        "keys_accepted_support_and_purity": 20,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 104078
+      }
+    },
+    "1": {
+      "depth1": {
+        "num_nodes": 98063,
+        "num_triples": 143955,
+        "candidates": 57937,
+        "keys_with_support": 15,
+        "keys_accepted_support_and_purity": 10,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 57120
+      },
+      "depth2": {
+        "num_nodes": 212303,
+        "num_triples": 258195,
+        "candidates": 115057,
+        "keys_with_support": 25,
+        "keys_accepted_support_and_purity": 20,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 114240
+      }
+    },
+    "2": {
+      "depth1": {
+        "num_nodes": 119747,
+        "num_triples": 165639,
+        "candidates": 79046,
+        "keys_with_support": 13,
+        "keys_accepted_support_and_purity": 9,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 78804
+      },
+      "depth2": {
+        "num_nodes": 277355,
+        "num_triples": 323247,
+        "candidates": 157850,
+        "keys_with_support": 22,
+        "keys_accepted_support_and_purity": 18,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 157608
+      }
+    },
+    "3": {
+      "depth1": {
+        "num_nodes": 120525,
+        "num_triples": 166417,
+        "candidates": 79926,
+        "keys_with_support": 21,
+        "keys_accepted_support_and_purity": 8,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 79582
+      },
+      "depth2": {
+        "num_nodes": 279689,
+        "num_triples": 325581,
+        "candidates": 159508,
+        "keys_with_support": 29,
+        "keys_accepted_support_and_purity": 16,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 159164
+      }
+    },
+    "4": {
+      "depth1": {
+        "num_nodes": 120738,
+        "num_triples": 166630,
+        "candidates": 81801,
+        "keys_with_support": 26,
+        "keys_accepted_support_and_purity": 7,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 79795
+      },
+      "depth2": {
+        "num_nodes": 280328,
+        "num_triples": 326220,
+        "candidates": 161596,
+        "keys_with_support": 33,
+        "keys_accepted_support_and_purity": 14,
+        "accepted_keys_touching_genuine_nodes": 0,
+        "genuine_nodes_under_accepted_keys": 0,
+        "nodes_under_accepted_keys": 159590
+      }
+    }
+  }
+}

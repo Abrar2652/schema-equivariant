@@ -1,0 +1,34 @@
+{
+  "dataset": "AristoV4",
+  "num_eval_triples": 800,
+  "relation_graph": {
+    "num_edges_original": 6831440,
+    "num_edges_inverted": 6831440,
+    "sigma_only_exact_match": true,
+    "sigma_only_jaccard": 1.0,
+    "sigma_typeswap_exact_match": false,
+    "sigma_typeswap_jaccard": 0.2900589336350768,
+    "identity_jaccard": 0.2900589336350768
+  },
+  "as_shipped": {
+    "original_mrr": 0.3100723922252655,
+    "inverted_mrr": 0.272468239068985,
+    "rel_drop_pct": 12.12753992266469,
+    "evc": 0.21125000715255737,
+    "pdd_js": 0.056455790996551514
+  },
+  "consistent_query_relation": {
+    "original_mrr": 0.2796296179294586,
+    "inverted_mrr": 0.2797858715057373,
+    "rel_drop_pct": -0.055878764715869327,
+    "evc": 0.9987499713897705,
+    "pdd_js": -9.741185635903093e-10
+  },
+  "tied_interactions": {
+    "original_mrr": 0.17325134575366974,
+    "inverted_mrr": 0.19244064390659332,
+    "rel_drop_pct": -11.075987935012693,
+    "evc": 0.10312499850988388,
+    "pdd_js": 0.04690897464752197
+  }
+}

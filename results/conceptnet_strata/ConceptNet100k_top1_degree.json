@@ -1,0 +1,36 @@
+{
+ "original": {
+  "top1_is_entity": 1.0,
+  "median_deg_top1": 38.0,
+  "mean_deg_top1": 321.54791259765625,
+  "frac_top1_deg_gt30": 0.5429166555404663
+ },
+ "deleted": {
+  "top1_is_entity": 1.0,
+  "median_deg_top1": 321.0,
+  "mean_deg_top1": 591.349609375,
+  "frac_top1_deg_gt30": 0.8354166746139526
+ },
+ "noise": {
+  "top1_is_entity": 1.0,
+  "median_deg_top1": 190.0,
+  "mean_deg_top1": 497.4629211425781,
+  "frac_top1_deg_gt30": 0.7870833277702332
+ },
+ "T2": {
+  "top1_is_entity": 1.0,
+  "median_deg_top1": 236.0,
+  "mean_deg_top1": 526.205810546875,
+  "frac_top1_deg_gt30": 0.875
+ },
+ "MIXED": {
+  "top1_is_entity": 1.0,
+  "median_deg_top1": 216.0,
+  "mean_deg_top1": 444.85626220703125,
+  "frac_top1_deg_gt30": 0.7537500262260437
+ },
+ "true_answer": {
+  "median_deg": 43.0,
+  "frac_deg_gt30": 0.6033333539962769
+ }
+}

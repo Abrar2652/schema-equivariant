@@ -1,0 +1,34 @@
+{
+  "dataset": "CoDExSmall",
+  "num_eval_triples": 800,
+  "relation_graph": {
+    "num_edges_original": 6944,
+    "num_edges_inverted": 6944,
+    "sigma_only_exact_match": true,
+    "sigma_only_jaccard": 1.0,
+    "sigma_typeswap_exact_match": false,
+    "sigma_typeswap_jaccard": 0.14135437212360288,
+    "identity_jaccard": 0.14135437212360288
+  },
+  "as_shipped": {
+    "original_mrr": 0.4714336097240448,
+    "inverted_mrr": 0.4397774934768677,
+    "rel_drop_pct": 6.714861985700836,
+    "evc": 0.2462500035762787,
+    "pdd_js": 0.059935104101896286
+  },
+  "consistent_query_relation": {
+    "original_mrr": 0.4558069705963135,
+    "inverted_mrr": 0.4558069705963135,
+    "rel_drop_pct": 0.0,
+    "evc": 1.0,
+    "pdd_js": -1.9644008641961364e-10
+  },
+  "tied_interactions": {
+    "original_mrr": 0.3592549264431,
+    "inverted_mrr": 0.4106124937534332,
+    "rel_drop_pct": -14.295577744420282,
+    "evc": 0.21562500298023224,
+    "pdd_js": 0.06326939910650253
+  }
+}

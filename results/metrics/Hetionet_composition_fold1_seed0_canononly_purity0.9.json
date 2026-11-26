@@ -1,0 +1,46 @@
+{
+  "dataset": "Hetionet",
+  "fold": 1,
+  "steps": 1200,
+  "records": {
+    "zeroshot": {
+      "original": 0.23603105545043945,
+      "depth1": {
+        "mrr": 0.1880936473608017,
+        "evc": 0.029999999329447746
+      },
+      "depth2": {
+        "mrr": 0.18783050775527954,
+        "evc": 0.03500000014901161
+      }
+    },
+    "canon x1 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.23603104054927826,
+        "evc": 1.0,
+        "nodes_after": 45158,
+        "eval_kept": 200
+      },
+      "depth2": {
+        "mrr": 0.1880936473608017,
+        "evc": 0.029999999329447746,
+        "nodes_after": 1596661,
+        "eval_kept": 200
+      }
+    },
+    "canon fixed-pt/purity0.9 (zero-shot)": {
+      "depth1": {
+        "mrr": 0.23603104054927826,
+        "evc": 0.9950000047683716,
+        "nodes_after": 45158,
+        "eval_kept": 200
+      },
+      "depth2": {
+        "mrr": 0.23603104054927826,
+        "evc": 0.9975000023841858,
+        "nodes_after": 45158,
+        "eval_kept": 200
+      }
+    }
+  }
+}

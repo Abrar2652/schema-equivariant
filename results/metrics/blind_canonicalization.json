@@ -1,0 +1,119 @@
+{
+  "CoDExSmall": {
+    "original_mrr": 0.47163113951683044,
+    "eval_kept": 1828,
+    "eval_total": 1828,
+    "collapsed_nodes": 0,
+    "recovered_edges": 0,
+    "frac_edges_damaged": 0.0,
+    "canon": {
+      "mrr": 0.47163113951683044,
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "evc": 1.0,
+      "collapsed_nodes": 0
+    },
+    "seconds": 65.9
+  },
+  "ConceptNet100k": {
+    "original_mrr": 0.06137328967452049,
+    "eval_kept": 1200,
+    "eval_total": 1200,
+    "collapsed_nodes": 1942,
+    "recovered_edges": 1942,
+    "frac_edges_damaged": 0.03835,
+    "canon": {
+      "mrr": 0.16047829389572144,
+      "delta_mrr": 0.09910500049591064,
+      "ci_low": 0.08833583444356918,
+      "ci_high": 0.1103946641087532,
+      "evc": 0.24166665971279144,
+      "collapsed_nodes": 1942
+    },
+    "randomcollapse": {
+      "mrr": 0.18674889206886292,
+      "delta_mrr": 0.12537559866905212,
+      "ci_low": 0.11375346034765244,
+      "ci_high": 0.13731230795383453,
+      "evc": 0.2291666716337204,
+      "collapsed_nodes": 1632
+    },
+    "seconds": 319.2
+  },
+  "WN18RR": {
+    "original_mrr": 0.3709557354450226,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 9651,
+    "recovered_edges": 9651,
+    "frac_edges_damaged": 0.215097598894455,
+    "canon": {
+      "mrr": 0.3458734452724457,
+      "delta_mrr": -0.025082290172576904,
+      "ci_low": -0.03810471296310425,
+      "ci_high": -0.01231731940060854,
+      "evc": 0.31825000047683716,
+      "collapsed_nodes": 9651
+    },
+    "randomcollapse": {
+      "mrr": 0.40017271041870117,
+      "delta_mrr": 0.02921697497367859,
+      "ci_low": 0.01784813404083252,
+      "ci_high": 0.040440648794174194,
+      "evc": 0.4632500112056732,
+      "collapsed_nodes": 2107
+    },
+    "seconds": 344.2
+  },
+  "DBpedia100k": {
+    "original_mrr": 0.3981187641620636,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 4714,
+    "recovered_edges": 4714,
+    "frac_edges_damaged": 0.01566176347540874,
+    "canon": {
+      "mrr": 0.3898613154888153,
+      "delta_mrr": -0.008257448673248291,
+      "ci_low": -0.014235318638384342,
+      "ci_high": -0.002346482127904892,
+      "evc": 0.7135000228881836,
+      "collapsed_nodes": 4714
+    },
+    "randomcollapse": {
+      "mrr": 0.3787512481212616,
+      "delta_mrr": -0.019367516040802002,
+      "ci_low": -0.025274168699979782,
+      "ci_high": -0.01357046328485012,
+      "evc": 0.7300000190734863,
+      "collapsed_nodes": 4524
+    },
+    "seconds": 1677.4
+  },
+  "AristoV4": {
+    "original_mrr": 0.18822096288204193,
+    "eval_kept": 2000,
+    "eval_total": 2000,
+    "collapsed_nodes": 853,
+    "recovered_edges": 853,
+    "frac_edges_damaged": 0.007024863233663276,
+    "canon": {
+      "mrr": 0.18992753326892853,
+      "delta_mrr": 0.0017065703868865967,
+      "ci_low": -0.0004216112138237804,
+      "ci_high": 0.0037946791853755713,
+      "evc": 0.8744999766349792,
+      "collapsed_nodes": 853
+    },
+    "randomcollapse": {
+      "mrr": 0.19045493006706238,
+      "delta_mrr": 0.0022339671850204468,
+      "ci_low": -0.0005172926466912031,
+      "ci_high": 0.004896743688732386,
+      "evc": 0.7692499756813049,
+      "collapsed_nodes": 853
+    },
+    "seconds": 6294.1
+  }
+}

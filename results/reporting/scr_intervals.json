@@ -1,0 +1,87 @@
+{
+ "CoDExSmall_ultra_n1200_seed0_scr": {
+  "n_triples": 1828,
+  "mrr_original": 0.4716311991214752,
+  "mrr_T2": 0.355455219745636,
+  "mrr_deleted": 0.3526868224143982,
+  "deletion_loss": 0.11894437670707703,
+  "deletion_loss_ci": [
+   0.10805443674325943,
+   0.1296858936548233
+  ],
+  "scr": 0.9767252802848816,
+  "scr_ci": [
+   0.912627637386322,
+   1.0459811687469482
+  ],
+  "frac_boot_nonpositive_denominator": 0.0
+ },
+ "CoDExSmall_ultra_n1200_seed1_scr": {
+  "n_triples": 1828,
+  "mrr_original": 0.4716311991214752,
+  "mrr_T2": 0.355455219745636,
+  "mrr_deleted": 0.3526901602745056,
+  "deletion_loss": 0.1189410388469696,
+  "deletion_loss_ci": [
+   0.1080511137843132,
+   0.12967975437641144
+  ],
+  "scr": 0.9767526984214783,
+  "scr_ci": [
+   0.912651002407074,
+   1.045983910560608
+  ],
+  "frac_boot_nonpositive_denominator": 0.0
+ },
+ "DBpedia100k_ultra_n500_seed0_e1c_scr": {
+  "n_triples": 2500,
+  "mrr_original": 0.39774560928344727,
+  "mrr_T2": 0.17749054729938507,
+  "mrr_deleted": 0.2289944589138031,
+  "deletion_loss": 0.16875115036964417,
+  "deletion_loss_ci": [
+   0.15576636791229248,
+   0.182073712348938
+  ],
+  "scr": 1.305206298828125,
+  "scr_ci": [
+   1.2453782558441162,
+   1.3708305358886719
+  ],
+  "frac_boot_nonpositive_denominator": 0.0
+ },
+ "WN18RR_ultra_n600_seed0_scr": {
+  "n_triples": 2009,
+  "mrr_original": 0.3743453025817871,
+  "mrr_T2": 0.24073490500450134,
+  "mrr_deleted": 0.2117432951927185,
+  "deletion_loss": 0.1626020073890686,
+  "deletion_loss_ci": [
+   0.15122723579406738,
+   0.1745322197675705
+  ],
+  "scr": 0.8217020034790039,
+  "scr_ci": [
+   0.7792079448699951,
+   0.8622325658798218
+  ],
+  "frac_boot_nonpositive_denominator": 0.0
+ },
+ "WN18RR_ultra_n600_seed1_scr": {
+  "n_triples": 2009,
+  "mrr_original": 0.3755248486995697,
+  "mrr_T2": 0.23917146027088165,
+  "mrr_deleted": 0.20881639420986176,
+  "deletion_loss": 0.16670845448970795,
+  "deletion_loss_ci": [
+   0.15510690212249756,
+   0.17815029621124268
+  ],
+  "scr": 0.8179152607917786,
+  "scr_ci": [
+   0.7761996388435364,
+   0.8583185076713562
+  ],
+  "frac_boot_nonpositive_denominator": 0.0
+ }
+}
